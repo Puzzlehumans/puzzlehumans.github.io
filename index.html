@@ -332,10 +332,7 @@
 
     .tag {
 
-      border:
-
-        1px solid
-        rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.09);
 
       border-radius: 999px;
 
@@ -423,7 +420,7 @@
 
 
     /* =========================================================
-       SECTIONS
+       GENERAL SECTIONS
     ========================================================= */
 
     section {
@@ -564,82 +561,19 @@
 
 
     /* =========================================================
-       ROLE FOCUS
+       PORTFOLIO
     ========================================================= */
 
-    .roles-grid {
+    #portfolio {
 
-      display: grid;
-
-      grid-template-columns: repeat(3, 1fr);
-
-      gap: 20px;
+      min-height: 420px;
 
     }
 
 
-    .role-card {
+    .portfolio-intro {
 
-      min-height: 240px;
-
-      padding: 30px;
-
-      border: 1px solid var(--border);
-
-      border-radius: 13px;
-
-      background: var(--card);
-
-      transition:
-        transform 0.25s ease,
-        border 0.25s ease,
-        background 0.25s ease;
-
-    }
-
-
-    .role-card:hover {
-
-      transform: translateY(-4px);
-
-      border-color: rgba(88, 213, 201, 0.28);
-
-      background: var(--card-hover);
-
-    }
-
-
-    .role-number {
-
-      color: var(--accent);
-
-      font-size: 12px;
-
-      letter-spacing: 1.5px;
-
-      font-weight: 700;
-
-      margin-bottom: 25px;
-
-    }
-
-
-    .role-card h3 {
-
-      font-size: 24px;
-
-      letter-spacing: -0.6px;
-
-      margin-bottom: 15px;
-
-    }
-
-
-    .role-card p {
-
-      color: var(--text-secondary);
-
-      font-size: 15px;
+      max-width: 760px;
 
     }
 
@@ -1032,13 +966,6 @@
       }
 
 
-      .roles-grid {
-
-        grid-template-columns: 1fr;
-
-      }
-
-
       .skills-grid {
 
         grid-template-columns: repeat(2, 1fr);
@@ -1144,7 +1071,9 @@
     <div class="container nav-inner">
 
       <div class="brand">
+
         Rommel <span>Pazmiño</span>
+
       </div>
 
 
@@ -1154,8 +1083,8 @@
           About
         </a>
 
-        <a href="#focus">
-          Focus
+        <a href="#portfolio">
+          Portfolio
         </a>
 
         <a href="#capabilities">
@@ -1272,9 +1201,11 @@
 
             <a
               class="button button-primary"
-              href="#experience"
+              href="#portfolio"
             >
-              View Experience
+
+              View Portfolio
+
             </a>
 
 
@@ -1282,7 +1213,9 @@
               class="button button-secondary"
               href="mailto:rpazmino@puzzlehumans.com"
             >
+
               Contact Me
+
             </a>
 
 
@@ -1292,7 +1225,9 @@
               target="_blank"
               rel="noopener noreferrer"
             >
+
               GitHub
+
             </a>
 
           </div>
@@ -1315,7 +1250,9 @@
 
 
         <div class="section-label">
+
           01 / About
+
         </div>
 
 
@@ -1411,7 +1348,7 @@
               </div>
 
               <div class="fact-label">
-                Experience connecting operational data and physical systems
+                Operational data and physical systems
               </div>
 
             </div>
@@ -1441,104 +1378,47 @@
 
 
     <!-- =========================================================
-         PROFESSIONAL FOCUS
+         PORTFOLIO
     ========================================================== -->
 
-    <section id="focus">
+    <section id="portfolio">
 
       <div class="container">
 
 
         <div class="section-label">
-          02 / Professional Focus
+
+          02 / Portfolio
+
         </div>
 
 
         <h2 class="section-title">
 
-          Target engineering roles
+          Selected Projects
 
         </h2>
 
 
-        <p class="section-intro">
+        <div class="portfolio-intro">
 
-          Roles where my background in engineering,
-          operational technology and connected systems can add
-          context to modern data and machine-learning architectures.
+          <p class="section-intro">
 
-        </p>
+            A selection of projects in data engineering,
+            data science and machine learning.
 
-
-        <div class="roles-grid">
-
-
-          <div class="role-card">
-
-            <div class="role-number">
-              ROLE 01
-            </div>
-
-            <h3>
-              Data Engineer
-            </h3>
-
-            <p>
-
-              Data ingestion, data pipelines, operational data
-              integration and reliable data architectures connecting
-              applications, infrastructure and physical systems.
-
-            </p>
-
-          </div>
-
-
-
-          <div class="role-card">
-
-            <div class="role-number">
-              ROLE 02
-            </div>
-
-            <h3>
-              Data Science
-            </h3>
-
-            <p>
-
-              Analysis of operational and telemetry data to identify
-              patterns, anomalies, relationships and actionable
-              insights for real-world decision-making.
-
-            </p>
-
-          </div>
-
-
-
-          <div class="role-card">
-
-            <div class="role-number">
-              ROLE 03
-            </div>
-
-            <h3>
-              ML Engineer
-            </h3>
-
-            <p>
-
-              Engineering-oriented machine learning applied to
-              monitoring, operational intelligence and systems
-              that interact with real physical environments.
-
-            </p>
-
-          </div>
-
+          </p>
 
         </div>
+
+
+        <!--
+        ==========================================================
+        LOS PROYECTOS SE IRÁN INCORPORANDO AQUÍ UNO POR UNO.
+        NO SE MUESTRA NADA PÚBLICAMENTE TODAVÍA.
+        ==========================================================
+        -->
+
 
       </div>
 
@@ -1556,7 +1436,9 @@
 
 
         <div class="section-label">
+
           03 / Capabilities
+
         </div>
 
 
@@ -1570,8 +1452,8 @@
         <p class="section-intro">
 
           Experience spanning data-driven operational systems,
-          connected infrastructure, cybersecurity, electronic systems
-          and high-availability technology environments.
+          connected infrastructure, electronic systems,
+          cybersecurity and high-availability technology environments.
 
         </p>
 
@@ -1824,13 +1706,15 @@
 
 
         <div class="section-label">
+
           04 / Experience
+
         </div>
 
 
         <h2 class="section-title">
 
-          Professional experience
+          Professional Experience
 
         </h2>
 
@@ -1952,8 +1836,7 @@
             <p>
 
               Experience with route traceability, monitoring dashboards,
-              event-driven alerts and anomaly-oriented operational
-              monitoring.
+              event-driven alerts and anomaly-oriented operational monitoring.
 
             </p>
 
@@ -2011,9 +1894,9 @@
 
             <p>
 
-              Designed and implemented an open-source Security
-              Operations Center integrating monitoring,
-              alerting and incident-response workflows.
+              Designed and implemented an open-source
+              Security Operations Center integrating
+              monitoring, alerting and incident-response workflows.
 
             </p>
 
@@ -2054,8 +1937,8 @@
             <p>
 
               Technical planning, multidisciplinary coordination
-              and infrastructure delivery for hospital and
-              mission-critical environments.
+              and infrastructure delivery for hospital
+              and mission-critical environments.
 
             </p>
 
@@ -2084,13 +1967,15 @@
          SELECTED EXPERIENCE
     ========================================================== -->
 
-    <section>
+    <section id="selected-experience">
 
       <div class="container">
 
 
         <div class="section-label">
+
           05 / Selected Experience
+
         </div>
 
 
@@ -2099,6 +1984,15 @@
           Engineering experience with measurable scale
 
         </h2>
+
+
+        <p class="section-intro">
+
+          Selected examples of engineering work across
+          operational technology, infrastructure,
+          telemetry and critical systems.
+
+        </p>
 
 
         <div class="highlights-grid">
@@ -2114,7 +2008,7 @@
 
               Deployment of fleet telemetry systems supporting
               real-time monitoring of distribution vehicles
-              for operational environments.
+              in operational environments.
 
             </p>
 
@@ -2229,13 +2123,15 @@
 
 
         <div class="section-label">
+
           06 / Education
+
         </div>
 
 
         <h2 class="section-title">
 
-          Academic background
+          Academic Background
 
         </h2>
 
@@ -2334,27 +2230,30 @@
          RESEARCH
     ========================================================== -->
 
-    <section>
+    <section id="research">
 
       <div class="container">
 
 
         <div class="section-label">
+
           07 / Research
+
         </div>
 
 
         <h2 class="section-title">
 
-          Research & technical background
+          Research & Technical Background
 
         </h2>
 
 
         <p class="section-intro">
 
-          Academic and engineering work involving advanced electronic
-          systems, microelectronics and scientific instrumentation.
+          Academic and engineering work involving advanced
+          electronic systems, microelectronics
+          and scientific instrumentation.
 
         </p>
 
@@ -2375,7 +2274,7 @@
 
               Integration of a data compression system into
               the readout electronics of the PETALO project
-              in Valencia, related to positron-emission
+              in Valencia, related to positron emission
               instrumentation based on liquid xenon.
 
             </p>
@@ -2445,8 +2344,8 @@
 
             Interested in opportunities where data engineering,
             analytics and machine learning interact with
-            operational systems, logistics, IoT or
-            other real-world environments.
+            operational systems, logistics, IoT
+            or other real-world environments.
 
           </p>
 
