@@ -1,55 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Rommel Pazmiño | Engineering, Data & Intelligent Systems</title>
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Rommel Pazmiño | Data Engineering · Data Science · Machine Learning
+  </title>
 
   <meta
     name="description"
-    content="Engineering portfolio of Rommel Pazmiño. Electronic Systems Engineer focused on critical infrastructure, data, cybersecurity, IoT and intelligent systems."
-  />
+    content="Professional portfolio of Rommel Pazmiño. Engineering profile focused on Data Engineering, Data Science, Machine Learning, IoT, telemetry and intelligent operational systems."
+  >
+
+  <meta
+    name="author"
+    content="Rommel Pazmiño"
+  >
+
+  <meta
+    name="theme-color"
+    content="#080d14"
+  >
+
 
   <style>
+
+    /* =========================================================
+       GLOBAL VARIABLES
+    ========================================================= */
+
     :root {
-      --bg: #090d13;
-      --bg-soft: #10161f;
-      --card: #121a24;
-      --card-hover: #17212d;
 
-      --text: #f4f7fb;
-      --text-soft: #a6b1c1;
-      --text-muted: #758195;
+      --background: #080d14;
+      --background-secondary: #0d141e;
 
-      --accent: #56d4c7;
-      --accent-2: #6ea8ff;
+      --card: #111a25;
+      --card-hover: #16212e;
 
-      --border: rgba(255,255,255,0.08);
+      --text-primary: #f4f7fb;
+      --text-secondary: #aab5c5;
+      --text-muted: #778397;
+
+      --accent: #58d5c9;
+      --accent-soft: rgba(88, 213, 201, 0.12);
+
+      --border: rgba(255, 255, 255, 0.08);
 
       --max-width: 1180px;
+
     }
+
+
+    /* =========================================================
+       RESET
+    ========================================================= */
 
     * {
-      box-sizing: border-box;
+
       margin: 0;
       padding: 0;
+
+      box-sizing: border-box;
+
     }
+
 
     html {
+
       scroll-behavior: smooth;
+
     }
 
-    body {
-      background:
-        radial-gradient(
-          circle at top right,
-          rgba(86,212,199,0.06),
-          transparent 32%
-        ),
-        var(--bg);
 
-      color: var(--text);
+    body {
+
+      background:
+
+        radial-gradient(
+          circle at 85% 8%,
+          rgba(88, 213, 201, 0.07),
+          transparent 28%
+        ),
+
+        radial-gradient(
+          circle at 10% 35%,
+          rgba(80, 110, 180, 0.035),
+          transparent 30%
+        ),
+
+        var(--background);
+
+      color: var(--text-primary);
 
       font-family:
         Inter,
@@ -61,611 +109,1085 @@
         Arial,
         sans-serif;
 
-      line-height: 1.6;
+      line-height: 1.65;
+
+      -webkit-font-smoothing: antialiased;
+
     }
+
 
     a {
+
       color: inherit;
       text-decoration: none;
+
     }
+
 
     .container {
+
       width: min(92%, var(--max-width));
+
       margin: 0 auto;
+
     }
 
-    /* ---------------------------------
+
+    /* =========================================================
        NAVIGATION
-    ---------------------------------- */
+    ========================================================= */
 
     nav {
+
       position: sticky;
+
       top: 0;
+
       z-index: 1000;
 
-      background: rgba(9, 13, 19, 0.88);
-      backdrop-filter: blur(15px);
+      background: rgba(8, 13, 20, 0.88);
+
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
 
       border-bottom: 1px solid var(--border);
+
     }
+
 
     .nav-inner {
-      height: 72px;
+
+      min-height: 72px;
 
       display: flex;
-      align-items: center;
+
       justify-content: space-between;
+      align-items: center;
+
+      gap: 30px;
+
     }
+
 
     .brand {
+
       font-size: 18px;
-      font-weight: 700;
+
+      font-weight: 750;
+
       letter-spacing: -0.3px;
+
+      white-space: nowrap;
+
     }
+
 
     .brand span {
+
       color: var(--accent);
+
     }
+
 
     .nav-links {
-      display: flex;
-      gap: 28px;
-
-      color: var(--text-soft);
-      font-size: 14px;
-    }
-
-    .nav-links a {
-      transition: 0.2s ease;
-    }
-
-    .nav-links a:hover {
-      color: var(--text);
-    }
-
-    /* ---------------------------------
-       HERO
-    ---------------------------------- */
-
-    .hero {
-      min-height: 82vh;
 
       display: flex;
+
       align-items: center;
 
-      padding: 90px 0 70px;
+      gap: 28px;
+
+      color: var(--text-secondary);
+
+      font-size: 14px;
+
     }
+
+
+    .nav-links a {
+
+      transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+
+    }
+
+
+    .nav-links a:hover {
+
+      color: var(--text-primary);
+
+      transform: translateY(-1px);
+
+    }
+
+
+    /* =========================================================
+       HERO
+    ========================================================= */
+
+    .hero {
+
+      min-height: 84vh;
+
+      display: flex;
+
+      align-items: center;
+
+      padding: 110px 0 90px;
+
+      border-top: none;
+
+    }
+
 
     .hero-content {
-      max-width: 900px;
+
+      max-width: 960px;
+
     }
 
+
     .eyebrow {
+
       color: var(--accent);
+
+      font-size: 13px;
+
+      font-weight: 750;
+
+      letter-spacing: 2px;
 
       text-transform: uppercase;
 
-      letter-spacing: 2px;
-      font-size: 13px;
-      font-weight: 700;
+      margin-bottom: 26px;
 
-      margin-bottom: 24px;
     }
+
 
     h1 {
-      font-size: clamp(48px, 8vw, 88px);
-      line-height: 0.96;
-      letter-spacing: -4px;
 
-      margin-bottom: 24px;
-    }
+      font-size: clamp(54px, 9vw, 96px);
 
-    .hero-title {
-      font-size: clamp(21px, 3vw, 32px);
+      line-height: 0.94;
 
-      color: var(--text-soft);
-
-      line-height: 1.3;
-
-      max-width: 800px;
+      letter-spacing: -5px;
 
       margin-bottom: 30px;
+
     }
 
-    .hero-description {
-      max-width: 730px;
 
-      color: var(--text-soft);
+    .hero-role {
+
+      max-width: 940px;
+
+      font-size: clamp(24px, 3.4vw, 37px);
+
+      font-weight: 600;
+
+      line-height: 1.25;
+
+      letter-spacing: -1px;
+
+      color: var(--text-primary);
+
+      margin-bottom: 28px;
+
+    }
+
+
+    .hero-role span {
+
+      color: var(--accent);
+
+    }
+
+
+    .hero-description {
+
+      max-width: 790px;
+
+      color: var(--text-secondary);
 
       font-size: 18px;
 
-      margin-bottom: 36px;
+      margin-bottom: 34px;
+
     }
 
+
     .hero-tags {
+
       display: flex;
+
       flex-wrap: wrap;
 
       gap: 10px;
 
       margin-bottom: 38px;
+
     }
 
-    .tag {
-      padding: 8px 13px;
 
-      border: 1px solid var(--border);
+    .tag {
+
+      border:
+
+        1px solid
+        rgba(255, 255, 255, 0.09);
+
       border-radius: 999px;
+
+      padding: 8px 14px;
+
+      background: rgba(255, 255, 255, 0.025);
+
+      color: var(--text-secondary);
 
       font-size: 13px;
 
-      color: var(--text-soft);
-
-      background: rgba(255,255,255,0.02);
     }
+
 
     .buttons {
+
       display: flex;
+
       flex-wrap: wrap;
+
       gap: 12px;
+
     }
 
+
     .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
 
       min-height: 48px;
 
-      padding: 0 20px;
+      display: inline-flex;
+
+      justify-content: center;
+      align-items: center;
+
+      padding: 0 21px;
 
       border-radius: 8px;
 
       border: 1px solid var(--border);
 
       font-size: 14px;
-      font-weight: 650;
 
-      transition: 0.2s ease;
+      font-weight: 700;
+
+      transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        border 0.2s ease;
+
     }
+
 
     .button-primary {
+
       background: var(--accent);
-      color: #06110f;
+
+      color: #07110f;
 
       border-color: var(--accent);
+
     }
+
 
     .button-primary:hover {
+
       transform: translateY(-2px);
+
     }
+
 
     .button-secondary {
-      background: rgba(255,255,255,0.025);
+
+      background: rgba(255, 255, 255, 0.025);
+
     }
+
 
     .button-secondary:hover {
-      background: rgba(255,255,255,0.06);
+
+      background: rgba(255, 255, 255, 0.065);
+
+      transform: translateY(-2px);
+
     }
 
-    /* ---------------------------------
+
+    /* =========================================================
        SECTIONS
-    ---------------------------------- */
+    ========================================================= */
 
     section {
-      padding: 100px 0;
+
+      padding: 105px 0;
+
       border-top: 1px solid var(--border);
+
     }
+
 
     .section-label {
+
       color: var(--accent);
 
       font-size: 12px;
-      font-weight: 700;
+
+      font-weight: 750;
 
       letter-spacing: 2px;
+
       text-transform: uppercase;
 
-      margin-bottom: 15px;
+      margin-bottom: 16px;
+
     }
+
 
     .section-title {
-      font-size: clamp(32px, 5vw, 50px);
-      line-height: 1.1;
 
-      letter-spacing: -1.5px;
+      max-width: 900px;
 
-      margin-bottom: 20px;
-    }
+      font-size: clamp(34px, 5vw, 52px);
 
-    .section-intro {
-      max-width: 720px;
+      line-height: 1.08;
 
-      color: var(--text-soft);
-
-      font-size: 17px;
-
-      margin-bottom: 55px;
-    }
-
-    /* ---------------------------------
-       ABOUT
-    ---------------------------------- */
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-
-      gap: 70px;
-    }
-
-    .about-text p {
-      color: var(--text-soft);
-
-      font-size: 17px;
-
-      margin-bottom: 20px;
-    }
-
-    .about-highlight {
-      color: var(--text) !important;
-      font-size: 22px !important;
-
-      line-height: 1.45;
-    }
-
-    .facts {
-      display: grid;
-
-      gap: 18px;
-    }
-
-    .fact {
-      border-left: 2px solid var(--accent);
-
-      padding-left: 18px;
-    }
-
-    .fact-value {
-      font-size: 25px;
-      font-weight: 700;
-    }
-
-    .fact-label {
-      font-size: 14px;
-      color: var(--text-muted);
-    }
-
-    /* ---------------------------------
-       PROJECTS
-    ---------------------------------- */
-
-    .projects-grid {
-      display: grid;
-
-      grid-template-columns: repeat(2, 1fr);
-
-      gap: 20px;
-    }
-
-    .project-card {
-      min-height: 270px;
-
-      background: var(--card);
-
-      border: 1px solid var(--border);
-      border-radius: 13px;
-
-      padding: 30px;
-
-      display: flex;
-      flex-direction: column;
-
-      transition: 0.25s ease;
-    }
-
-    .project-card:hover {
-      transform: translateY(-4px);
-
-      background: var(--card-hover);
-
-      border-color: rgba(86,212,199,0.3);
-    }
-
-    .project-number {
-      font-size: 12px;
-      color: var(--accent);
-
-      letter-spacing: 1.5px;
+      letter-spacing: -2px;
 
       margin-bottom: 22px;
+
     }
 
-    .project-card h3 {
+
+    .section-intro {
+
+      max-width: 780px;
+
+      color: var(--text-secondary);
+
+      font-size: 17px;
+
+      margin-bottom: 58px;
+
+    }
+
+
+    /* =========================================================
+       ABOUT
+    ========================================================= */
+
+    .about-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        minmax(0, 1.2fr)
+        minmax(260px, 0.8fr);
+
+      gap: 80px;
+
+      align-items: start;
+
+    }
+
+
+    .about-text p {
+
+      color: var(--text-secondary);
+
+      font-size: 17px;
+
+      margin-bottom: 21px;
+
+    }
+
+
+    .about-text .about-highlight {
+
+      color: var(--text-primary);
+
       font-size: 23px;
 
-      margin-bottom: 12px;
+      line-height: 1.45;
+
+      margin-bottom: 28px;
+
     }
 
-    .project-card p {
-      color: var(--text-soft);
 
-      font-size: 15px;
+    .facts {
 
-      flex-grow: 1;
+      display: grid;
+
+      gap: 25px;
+
     }
 
-    .project-status {
-      margin-top: 26px;
 
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
+    .fact {
+
+      padding-left: 20px;
+
+      border-left: 2px solid var(--accent);
+
+    }
+
+
+    .fact-value {
+
+      font-size: 27px;
+
+      font-weight: 750;
+
+      letter-spacing: -0.6px;
+
+      margin-bottom: 2px;
+
+    }
+
+
+    .fact-label {
 
       color: var(--text-muted);
+
+      font-size: 14px;
+
     }
 
-    /* ---------------------------------
-       EXPERTISE
-    ---------------------------------- */
 
-    .skills-grid {
+    /* =========================================================
+       ROLE FOCUS
+    ========================================================= */
+
+    .roles-grid {
+
       display: grid;
 
       grid-template-columns: repeat(3, 1fr);
 
       gap: 20px;
+
     }
 
+
+    .role-card {
+
+      min-height: 240px;
+
+      padding: 30px;
+
+      border: 1px solid var(--border);
+
+      border-radius: 13px;
+
+      background: var(--card);
+
+      transition:
+        transform 0.25s ease,
+        border 0.25s ease,
+        background 0.25s ease;
+
+    }
+
+
+    .role-card:hover {
+
+      transform: translateY(-4px);
+
+      border-color: rgba(88, 213, 201, 0.28);
+
+      background: var(--card-hover);
+
+    }
+
+
+    .role-number {
+
+      color: var(--accent);
+
+      font-size: 12px;
+
+      letter-spacing: 1.5px;
+
+      font-weight: 700;
+
+      margin-bottom: 25px;
+
+    }
+
+
+    .role-card h3 {
+
+      font-size: 24px;
+
+      letter-spacing: -0.6px;
+
+      margin-bottom: 15px;
+
+    }
+
+
+    .role-card p {
+
+      color: var(--text-secondary);
+
+      font-size: 15px;
+
+    }
+
+
+    /* =========================================================
+       CAPABILITIES
+    ========================================================= */
+
+    .skills-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 40px 28px;
+
+    }
+
+
     .skill-card {
+
       border-top: 1px solid var(--border);
 
       padding-top: 25px;
+
     }
+
 
     .skill-card h3 {
-      margin-bottom: 16px;
 
-      font-size: 18px;
+      font-size: 19px;
+
+      letter-spacing: -0.3px;
+
+      margin-bottom: 17px;
+
     }
+
 
     .skill-card ul {
+
       list-style: none;
+
     }
 
+
     .skill-card li {
-      color: var(--text-soft);
+
+      color: var(--text-secondary);
+
+      font-size: 15px;
 
       margin-bottom: 8px;
 
-      font-size: 15px;
+      padding-left: 16px;
+
+      position: relative;
+
     }
 
-    /* ---------------------------------
+
+    .skill-card li::before {
+
+      content: "•";
+
+      position: absolute;
+
+      left: 0;
+
+      color: var(--accent);
+
+    }
+
+
+    /* =========================================================
        EXPERIENCE
-    ---------------------------------- */
+    ========================================================= */
 
     .experience-item {
+
       display: grid;
 
       grid-template-columns: 220px 1fr;
 
-      gap: 50px;
+      gap: 52px;
 
-      padding: 38px 0;
+      padding: 42px 0;
 
       border-top: 1px solid var(--border);
+
     }
+
 
     .experience-date {
+
       color: var(--text-muted);
+
       font-size: 14px;
+
+      padding-top: 4px;
+
     }
+
+
+    .experience-content {
+
+      max-width: 830px;
+
+    }
+
 
     .experience-content h3 {
-      font-size: 23px;
 
-      margin-bottom: 4px;
+      font-size: 24px;
+
+      line-height: 1.25;
+
+      letter-spacing: -0.6px;
+
+      margin-bottom: 5px;
+
     }
+
 
     .company {
+
       color: var(--accent);
 
-      margin-bottom: 18px;
-
       font-size: 15px;
+
+      margin-bottom: 20px;
+
     }
+
 
     .experience-content p {
-      color: var(--text-soft);
 
-      max-width: 760px;
+      color: var(--text-secondary);
 
-      margin-bottom: 11px;
+      margin-bottom: 13px;
+
     }
 
-    /* ---------------------------------
-       CAREER HIGHLIGHTS
-    ---------------------------------- */
 
-    .highlight-grid {
+    /* =========================================================
+       SELECTED EXPERIENCE
+    ========================================================= */
+
+    .highlights-grid {
+
       display: grid;
 
       grid-template-columns: repeat(2, 1fr);
 
       gap: 18px;
+
     }
 
-    .highlight {
+
+    .highlight-card {
+
+      min-height: 190px;
+
+      padding: 27px;
+
+      border-radius: 11px;
+
       border: 1px solid var(--border);
 
-      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.018);
 
-      padding: 25px;
-
-      background: rgba(255,255,255,0.015);
     }
 
-    .highlight h3 {
-      font-size: 17px;
 
-      margin-bottom: 10px;
+    .highlight-card h3 {
+
+      font-size: 18px;
+
+      margin-bottom: 11px;
+
     }
 
-    .highlight p {
-      color: var(--text-soft);
+
+    .highlight-card p {
+
+      color: var(--text-secondary);
 
       font-size: 14px;
+
     }
 
-    /* ---------------------------------
+
+    /* =========================================================
        EDUCATION
-    ---------------------------------- */
+    ========================================================= */
 
     .education-item {
-      padding: 27px 0;
+
+      padding: 29px 0;
 
       border-top: 1px solid var(--border);
+
     }
+
 
     .education-item h3 {
-      font-size: 20px;
+
+      font-size: 21px;
+
+      letter-spacing: -0.4px;
 
       margin-bottom: 5px;
+
     }
 
+
     .education-place {
+
       color: var(--accent);
 
       margin-bottom: 4px;
+
     }
 
+
     .education-meta {
+
       color: var(--text-muted);
 
       font-size: 14px;
+
     }
 
-    /* ---------------------------------
-       CONTACT
-    ---------------------------------- */
 
-    .contact-box {
+    /* =========================================================
+       RESEARCH
+    ========================================================= */
+
+    .research-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(2, 1fr);
+
+      gap: 20px;
+
+    }
+
+
+    .research-card {
+
+      padding: 30px;
+
+      border-radius: 12px;
+
       border: 1px solid var(--border);
 
       background: var(--card);
 
-      padding: 50px;
-
-      border-radius: 14px;
     }
+
+
+    .research-card h3 {
+
+      font-size: 20px;
+
+      margin-bottom: 13px;
+
+    }
+
+
+    .research-card p {
+
+      color: var(--text-secondary);
+
+      font-size: 15px;
+
+    }
+
+
+    /* =========================================================
+       CONTACT
+    ========================================================= */
+
+    .contact-box {
+
+      border: 1px solid var(--border);
+
+      border-radius: 15px;
+
+      padding: 55px;
+
+      background:
+
+        linear-gradient(
+          135deg,
+          rgba(88, 213, 201, 0.055),
+          rgba(255, 255, 255, 0.015)
+        ),
+
+        var(--card);
+
+    }
+
 
     .contact-box h2 {
-      font-size: clamp(30px, 5vw, 48px);
 
-      margin-bottom: 15px;
+      max-width: 780px;
+
+      font-size: clamp(34px, 5vw, 52px);
+
+      line-height: 1.08;
+
+      letter-spacing: -2px;
+
+      margin-bottom: 20px;
+
     }
+
 
     .contact-box p {
-      color: var(--text-soft);
 
-      max-width: 650px;
+      max-width: 720px;
 
-      margin-bottom: 28px;
+      color: var(--text-secondary);
+
+      font-size: 17px;
+
+      margin-bottom: 30px;
+
     }
 
+
+    /* =========================================================
+       FOOTER
+    ========================================================= */
+
     footer {
-      padding: 35px 0;
+
+      padding: 38px 0;
 
       border-top: 1px solid var(--border);
 
       color: var(--text-muted);
 
       font-size: 13px;
+
     }
 
-    /* ---------------------------------
-       RESPONSIVE
-    ---------------------------------- */
 
-    @media (max-width: 850px) {
+    .footer-inner {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      gap: 20px;
+
+      flex-wrap: wrap;
+
+    }
+
+
+    /* =========================================================
+       RESPONSIVE
+    ========================================================= */
+
+    @media (max-width: 900px) {
 
       .nav-links {
+
         display: none;
+
       }
+
 
       h1 {
-        letter-spacing: -2px;
+
+        letter-spacing: -3px;
+
       }
 
-      .about-grid,
-      .projects-grid,
-      .skills-grid,
-      .highlight-grid {
+
+      .about-grid {
+
         grid-template-columns: 1fr;
+
+        gap: 50px;
+
       }
+
+
+      .roles-grid {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+      .skills-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+      }
+
 
       .experience-item {
+
         grid-template-columns: 1fr;
-        gap: 12px;
+
+        gap: 10px;
+
       }
+
+
+      .highlights-grid {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+      .research-grid {
+
+        grid-template-columns: 1fr;
+
+      }
+
+    }
+
+
+    @media (max-width: 600px) {
 
       .hero {
+
         min-height: auto;
-        padding: 100px 0 80px;
+
+        padding: 90px 0 75px;
+
       }
+
+
+      h1 {
+
+        font-size: 55px;
+
+        letter-spacing: -2.5px;
+
+      }
+
 
       section {
-        padding: 75px 0;
+
+        padding: 78px 0;
+
       }
 
-      .contact-box {
-        padding: 32px;
+
+      .skills-grid {
+
+        grid-template-columns: 1fr;
+
       }
+
+
+      .contact-box {
+
+        padding: 33px 25px;
+
+      }
+
+
+      .buttons {
+
+        width: 100%;
+
+      }
+
+
+      .button {
+
+        width: 100%;
+
+      }
+
     }
 
   </style>
+
 </head>
 
 
 <body>
 
-  <!-- =====================================
+
+  <!-- =========================================================
        NAVIGATION
-  ====================================== -->
+  ========================================================== -->
 
   <nav>
+
     <div class="container nav-inner">
 
       <div class="brand">
         Rommel <span>Pazmiño</span>
       </div>
 
+
       <div class="nav-links">
 
-        <a href="#about">About</a>
+        <a href="#about">
+          About
+        </a>
 
-        <a href="#projects">Projects</a>
+        <a href="#focus">
+          Focus
+        </a>
 
-        <a href="#expertise">Expertise</a>
+        <a href="#capabilities">
+          Capabilities
+        </a>
 
-        <a href="#experience">Experience</a>
+        <a href="#experience">
+          Experience
+        </a>
 
-        <a href="#education">Education</a>
+        <a href="#education">
+          Education
+        </a>
 
-        <a href="#contact">Contact</a>
+        <a href="#contact">
+          Contact
+        </a>
 
       </div>
 
     </div>
+
   </nav>
 
 
-  <!-- =====================================
-       HERO
-  ====================================== -->
 
   <main>
+
+
+    <!-- =========================================================
+         HERO
+    ========================================================== -->
 
     <section class="hero">
 
@@ -673,48 +1195,75 @@
 
         <div class="hero-content">
 
+
           <div class="eyebrow">
-            Engineering · Data · Intelligent Systems
+
+            Data Engineering · Data Science · Machine Learning
+
           </div>
+
 
           <h1>
-            Rommel<br />
+
+            Rommel<br>
             Pazmiño
+
           </h1>
 
-          <div class="hero-title">
 
-            Electronic Systems Engineer building technology
-            across physical infrastructure, data,
-            cybersecurity and intelligent systems.
+          <div class="hero-role">
+
+            Engineering data-driven systems
+            that connect <span>data</span>,
+            physical operations and intelligent decision-making.
 
           </div>
+
 
           <p class="hero-description">
 
-            Engineering professional with 19+ years of experience
-            working across critical infrastructure, data centers,
-            networking, cybersecurity, electronic systems and IoT.
-            Currently expanding this engineering foundation toward
-            data engineering, analytics and intelligent operational
-            systems.
+            Electronic Systems Engineer with 19+ years of experience
+            across critical technology infrastructure, IoT, telemetry,
+            networking and cybersecurity, with a professional focus on
+            Data Engineering, Data Science and Machine Learning for
+            operational and real-world environments.
 
           </p>
 
 
           <div class="hero-tags">
 
-            <span class="tag">Data & Analytics</span>
+            <span class="tag">
+              Data Engineering
+            </span>
 
-            <span class="tag">IoT / Edge Systems</span>
+            <span class="tag">
+              Data Science
+            </span>
 
-            <span class="tag">Cybersecurity</span>
+            <span class="tag">
+              Machine Learning
+            </span>
 
-            <span class="tag">Critical Infrastructure</span>
+            <span class="tag">
+              Data Pipelines
+            </span>
 
-            <span class="tag">Networking</span>
+            <span class="tag">
+              Operational Analytics
+            </span>
 
-            <span class="tag">Electronic Systems</span>
+            <span class="tag">
+              IoT & Telemetry
+            </span>
+
+            <span class="tag">
+              Geospatial Data
+            </span>
+
+            <span class="tag">
+              Critical Systems
+            </span>
 
           </div>
 
@@ -723,23 +1272,25 @@
 
             <a
               class="button button-primary"
-              href="#projects"
+              href="#experience"
             >
-              View Projects
+              View Experience
             </a>
+
 
             <a
               class="button button-secondary"
               href="mailto:rpazmino@puzzlehumans.com"
             >
-              Contact
+              Contact Me
             </a>
+
 
             <a
               class="button button-secondary"
               href="https://github.com/puzzlehumans"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
             >
               GitHub
             </a>
@@ -753,69 +1304,79 @@
     </section>
 
 
-    <!-- =====================================
+
+    <!-- =========================================================
          ABOUT
-    ====================================== -->
+    ========================================================== -->
 
     <section id="about">
 
       <div class="container">
 
+
         <div class="section-label">
           01 / About
         </div>
 
+
         <h2 class="section-title">
-          Engineering across the digital
-          and physical worlds.
+
+          Data engineering backed by
+          real-world engineering experience.
+
         </h2>
 
 
         <div class="about-grid">
 
+
           <div class="about-text">
+
 
             <p class="about-highlight">
 
-              My background combines electronic engineering,
-              critical IT infrastructure and operational technology,
-              with experience designing and operating systems where
-              reliability, security and real-world performance matter.
+              My engineering background spans electronic systems,
+              IT infrastructure, IoT, telemetry and critical
+              operational environments.
 
             </p>
+
 
             <p>
 
-              My professional experience includes data center
-              infrastructure, LAN/WAN architectures, Linux and Windows
-              servers, virtualization, cybersecurity operations,
-              network segmentation, business continuity and
-              IoT-enabled platforms.
+              This foundation gives me a practical perspective on data:
+              how it originates in physical systems, how it is transported,
+              monitored and protected, and how it can be transformed into
+              information for operational decision-making.
 
             </p>
+
 
             <p>
 
-              I have worked across enterprise, healthcare,
-              industrial and public-sector environments,
-              coordinating multidisciplinary infrastructure
-              and technology projects.
+              My experience includes connected systems, telemetry platforms,
+              data ingestion workflows, operational analytics, GPS-based
+              traceability, infrastructure architecture and high-availability
+              environments.
 
             </p>
+
 
             <p>
 
-              My current engineering direction focuses on the
-              intersection of data engineering, analytics,
-              IoT/edge systems and intelligent platforms for
-              operational and logistics environments.
+              I am particularly interested in Data Engineering,
+              Data Science and Machine Learning roles where software,
+              data and real-world operations intersect.
 
             </p>
+
 
           </div>
 
 
+
           <div class="facts">
+
 
             <div class="fact">
 
@@ -824,7 +1385,7 @@
               </div>
 
               <div class="fact-label">
-                Years in engineering and technology
+                Years of engineering experience
               </div>
 
             </div>
@@ -846,11 +1407,11 @@
             <div class="fact">
 
               <div class="fact-value">
-                IT + OT
+                Data + IoT
               </div>
 
               <div class="fact-label">
-                Infrastructure, electronics and connected systems
+                Experience connecting operational data and physical systems
               </div>
 
             </div>
@@ -859,14 +1420,15 @@
             <div class="fact">
 
               <div class="fact-value">
-                Data + IoT
+                IT + OT
               </div>
 
               <div class="fact-label">
-                Current focus on intelligent operational systems
+                Technology infrastructure and operational environments
               </div>
 
             </div>
+
 
           </div>
 
@@ -877,128 +1439,101 @@
     </section>
 
 
-    <!-- =====================================
-         PROJECT PORTFOLIO
-    ====================================== -->
 
-    <section id="projects">
+    <!-- =========================================================
+         PROFESSIONAL FOCUS
+    ========================================================== -->
+
+    <section id="focus">
 
       <div class="container">
 
+
         <div class="section-label">
-          02 / Selected Work
+          02 / Professional Focus
         </div>
 
+
         <h2 class="section-title">
-          Engineering Portfolio
+
+          Target engineering roles
+
         </h2>
+
 
         <p class="section-intro">
 
-          Detailed technical case studies are currently being prepared.
-          This section will progressively document selected engineering,
-          data, IoT and intelligent-systems projects including
-          architecture, technologies, engineering decisions and results.
+          Roles where my background in engineering,
+          operational technology and connected systems can add
+          context to modern data and machine-learning architectures.
 
         </p>
 
 
-        <div class="projects-grid">
+        <div class="roles-grid">
 
 
-          <div class="project-card">
+          <div class="role-card">
 
-            <div class="project-number">
-              CASE STUDY 01
+            <div class="role-number">
+              ROLE 01
             </div>
 
             <h3>
-              Intelligent Logistics Platform
+              Data Engineer
             </h3>
 
             <p>
 
-              Data, IoT, GPS, analytics and intelligent
-              operational systems applied to logistics
-              and cargo monitoring.
+              Data ingestion, data pipelines, operational data
+              integration and reliable data architectures connecting
+              applications, infrastructure and physical systems.
 
             </p>
-
-            <div class="project-status">
-              Case study in preparation
-            </div>
 
           </div>
 
 
-          <div class="project-card">
 
-            <div class="project-number">
-              CASE STUDY 02
+          <div class="role-card">
+
+            <div class="role-number">
+              ROLE 02
             </div>
 
             <h3>
-              Data & Geospatial Engineering
+              Data Science
             </h3>
 
             <p>
 
-              Data pipelines, telemetry, geospatial information
-              and operational analytics.
+              Analysis of operational and telemetry data to identify
+              patterns, anomalies, relationships and actionable
+              insights for real-world decision-making.
 
             </p>
-
-            <div class="project-status">
-              Case study in preparation
-            </div>
 
           </div>
 
 
-          <div class="project-card">
 
-            <div class="project-number">
-              CASE STUDY 03
+          <div class="role-card">
+
+            <div class="role-number">
+              ROLE 03
             </div>
 
             <h3>
-              AI & Intelligent Systems
+              ML Engineer
             </h3>
 
             <p>
 
-              Applied machine intelligence and analytics
-              for physical and operational environments.
+              Engineering-oriented machine learning applied to
+              monitoring, operational intelligence and systems
+              that interact with real physical environments.
 
             </p>
-
-            <div class="project-status">
-              Case study in preparation
-            </div>
-
-          </div>
-
-
-          <div class="project-card">
-
-            <div class="project-number">
-              CASE STUDY 04
-            </div>
-
-            <h3>
-              Edge & Electronic Systems
-            </h3>
-
-            <p>
-
-              Embedded electronics, sensing, telemetry
-              and intelligent edge architectures.
-
-            </p>
-
-            <div class="project-status">
-              Case study in preparation
-            </div>
 
           </div>
 
@@ -1010,27 +1545,33 @@
     </section>
 
 
-    <!-- =====================================
-         EXPERTISE
-    ====================================== -->
 
-    <section id="expertise">
+    <!-- =========================================================
+         CAPABILITIES
+    ========================================================== -->
+
+    <section id="capabilities">
 
       <div class="container">
 
+
         <div class="section-label">
-          03 / Expertise
+          03 / Capabilities
         </div>
 
+
         <h2 class="section-title">
-          Technical foundation
+
+          Multidisciplinary technical foundation
+
         </h2>
+
 
         <p class="section-intro">
 
-          A multidisciplinary engineering background spanning
-          IT infrastructure, information security, electronics
-          and connected systems.
+          Experience spanning data-driven operational systems,
+          connected infrastructure, cybersecurity, electronic systems
+          and high-availability technology environments.
 
         </p>
 
@@ -1041,41 +1582,191 @@
           <div class="skill-card">
 
             <h3>
-              Data & Systems
+              Data & Analytics
             </h3>
 
             <ul>
 
-              <li>Data & operational analytics</li>
-              <li>Telemetry platforms</li>
-              <li>IoT data integration</li>
-              <li>Linux & Windows Server</li>
-              <li>Virtualization</li>
-              <li>Cloud & hybrid environments</li>
+              <li>
+                Data ingestion pipelines
+              </li>
+
+              <li>
+                Operational analytics
+              </li>
+
+              <li>
+                Telemetry data integration
+              </li>
+
+              <li>
+                Data correlation
+              </li>
+
+              <li>
+                Monitoring dashboards
+              </li>
+
+              <li>
+                Operational reporting
+              </li>
 
             </ul>
 
           </div>
+
 
 
           <div class="skill-card">
 
             <h3>
-              Networks & Infrastructure
+              Telemetry & Geospatial
             </h3>
 
             <ul>
 
-              <li>Data Center Operations</li>
-              <li>LAN / WAN</li>
-              <li>Routing & Switching</li>
-              <li>Network Segmentation</li>
-              <li>High Availability</li>
-              <li>Critical Infrastructure</li>
+              <li>
+                GPS tracking systems
+              </li>
+
+              <li>
+                Route traceability
+              </li>
+
+              <li>
+                Fleet telemetry
+              </li>
+
+              <li>
+                Location-based operational data
+              </li>
+
+              <li>
+                Real-time monitoring
+              </li>
+
+              <li>
+                Event-based alerting
+              </li>
 
             </ul>
 
           </div>
+
+
+
+          <div class="skill-card">
+
+            <h3>
+              IoT & Electronic Systems
+            </h3>
+
+            <ul>
+
+              <li>
+                IoT platforms
+              </li>
+
+              <li>
+                Sensor integration
+              </li>
+
+              <li>
+                Telemetry systems
+              </li>
+
+              <li>
+                Embedded electronic systems
+              </li>
+
+              <li>
+                Instrumentation & control
+              </li>
+
+              <li>
+                Automation systems
+              </li>
+
+            </ul>
+
+          </div>
+
+
+
+          <div class="skill-card">
+
+            <h3>
+              Infrastructure
+            </h3>
+
+            <ul>
+
+              <li>
+                Linux & Windows Server
+              </li>
+
+              <li>
+                Data Center Operations
+              </li>
+
+              <li>
+                LAN / WAN
+              </li>
+
+              <li>
+                Routing & Switching
+              </li>
+
+              <li>
+                Virtualization
+              </li>
+
+              <li>
+                Cloud & hybrid environments
+              </li>
+
+            </ul>
+
+          </div>
+
+
+
+          <div class="skill-card">
+
+            <h3>
+              Reliability & Operations
+            </h3>
+
+            <ul>
+
+              <li>
+                High Availability
+              </li>
+
+              <li>
+                Business Continuity
+              </li>
+
+              <li>
+                Disaster Recovery
+              </li>
+
+              <li>
+                Infrastructure Risk
+              </li>
+
+              <li>
+                Incident Management
+              </li>
+
+              <li>
+                Operational KPIs
+              </li>
+
+            </ul>
+
+          </div>
+
 
 
           <div class="skill-card">
@@ -1086,72 +1777,29 @@
 
             <ul>
 
-              <li>SOC Design & Implementation</li>
-              <li>SIEM / Wazuh</li>
-              <li>FortiGate / OPNsense</li>
-              <li>Server Hardening</li>
-              <li>Incident Management</li>
-              <li>ISO/IEC 27001 Implementation</li>
+              <li>
+                SOC Design & Implementation
+              </li>
 
-            </ul>
+              <li>
+                SIEM
+              </li>
 
-          </div>
+              <li>
+                Network Segmentation
+              </li>
 
+              <li>
+                Server Hardening
+              </li>
 
-          <div class="skill-card">
+              <li>
+                FortiGate / OPNsense
+              </li>
 
-            <h3>
-              Electronics & IoT
-            </h3>
-
-            <ul>
-
-              <li>Electronic Systems</li>
-              <li>Embedded IoT Systems</li>
-              <li>Instrumentation</li>
-              <li>Telemetry</li>
-              <li>Electronic Security</li>
-              <li>Automation & Control</li>
-
-            </ul>
-
-          </div>
-
-
-          <div class="skill-card">
-
-            <h3>
-              Resilience
-            </h3>
-
-            <ul>
-
-              <li>Business Continuity</li>
-              <li>Disaster Recovery</li>
-              <li>UPS & Backup Power</li>
-              <li>Infrastructure Risk</li>
-              <li>High Availability Architecture</li>
-              <li>Operational Continuity</li>
-
-            </ul>
-
-          </div>
-
-
-          <div class="skill-card">
-
-            <h3>
-              Engineering Leadership
-            </h3>
-
-            <ul>
-
-              <li>Technical Project Leadership</li>
-              <li>Infrastructure Planning</li>
-              <li>Multidisciplinary Coordination</li>
-              <li>Vendor Evaluation</li>
-              <li>Technology Architecture</li>
-              <li>Technical Consulting</li>
+              <li>
+                ISO/IEC 27001
+              </li>
 
             </ul>
 
@@ -1165,215 +1813,298 @@
     </section>
 
 
-    <!-- =====================================
+
+    <!-- =========================================================
          EXPERIENCE
-    ====================================== -->
+    ========================================================== -->
 
     <section id="experience">
 
       <div class="container">
 
+
         <div class="section-label">
           04 / Experience
         </div>
 
+
         <h2 class="section-title">
-          Professional Experience
+
+          Professional experience
+
         </h2>
 
 
+
         <div class="experience-item">
 
+
           <div class="experience-date">
+
             Nov 2021 — Present
+
           </div>
 
 
           <div class="experience-content">
 
+
             <h3>
+
               Head of Infrastructure & IT Operations / Founder
+
             </h3>
 
+
             <div class="company">
+
               PuzzleHumans OU
+
             </div>
 
-            <p>
-
-              Founder and operator of data center infrastructure
-              supporting enterprise services, cybersecurity operations
-              and IoT platforms.
-
-            </p>
 
             <p>
 
-              Responsible for infrastructure spanning power,
-              networking, compute, storage and security with
-              focus on availability, resilience and performance.
+              Founder and operator of technology infrastructure
+              supporting enterprise services, cybersecurity operations,
+              IoT and telemetry platforms.
 
             </p>
+
 
             <p>
 
-              Leadership of LAN/WAN networks, physical and virtual
-              servers, storage, cybersecurity infrastructure,
-              business continuity and disaster recovery.
+              Responsible for the design and operation of critical
+              infrastructure spanning networking, compute, storage,
+              security and business continuity.
 
             </p>
+
 
             <p>
 
-              Implementation of enterprise network security using
-              Fortinet NGFW, network segmentation, monitoring
-              and SOC-driven cybersecurity operations.
+              Leadership of on-premise and cloud infrastructure,
+              high-availability environments, monitoring,
+              incident management and operational services.
 
             </p>
+
+
+            <p>
+
+              Integration and support of connected technology and
+              telemetry platforms operating on enterprise infrastructure.
+
+            </p>
+
 
           </div>
 
         </div>
 
 
+
         <div class="experience-item">
 
+
           <div class="experience-date">
+
+            Selected experience
+
+          </div>
+
+
+          <div class="experience-content">
+
+
+            <h3>
+
+              Data-Driven Operational Systems
+
+            </h3>
+
+
+            <div class="company">
+
+              IoT · Telemetry · Logistics · Analytics
+
+            </div>
+
+
+            <p>
+
+              Design and implementation of connected monitoring systems
+              integrating IoT sensors, GPS tracking, telemetry
+              and operational analytics.
+
+            </p>
+
+
+            <p>
+
+              Development of data ingestion pipelines used to correlate
+              time, location and sensor information for operational
+              insight and reporting.
+
+            </p>
+
+
+            <p>
+
+              Experience with route traceability, monitoring dashboards,
+              event-driven alerts and anomaly-oriented operational
+              monitoring.
+
+            </p>
+
+
+          </div>
+
+        </div>
+
+
+
+        <div class="experience-item">
+
+
+          <div class="experience-date">
+
             Selected engagements
+
           </div>
 
 
           <div class="experience-content">
 
+
             <h3>
+
               Infrastructure & Information Security Lead
+
             </h3>
 
+
             <div class="company">
-              Enterprise & Public Sector Projects
+
+              Enterprise & Public Sector
+
             </div>
 
-            <p>
-
-              Led infrastructure modernization and information
-              security initiatives aligned with ISO/IEC 27001,
-              including risk management, access control,
-              asset protection and cybersecurity operations.
-
-            </p>
 
             <p>
 
-              Designed secure network architectures, network
-              segmentation, threat prevention controls and
-              Security Operations Center capabilities.
+              Led modernization of critical systems and
+              cybersecurity implementations aligned with
+              ISO/IEC 27001.
 
             </p>
+
+
+            <p>
+
+              Designed secure network architectures,
+              segmentation and monitoring environments
+              supporting enterprise technology services.
+
+            </p>
+
+
+            <p>
+
+              Designed and implemented an open-source Security
+              Operations Center integrating monitoring,
+              alerting and incident-response workflows.
+
+            </p>
+
 
           </div>
 
         </div>
+
 
 
         <div class="experience-item">
 
+
           <div class="experience-date">
+
             Selected projects
+
           </div>
 
 
           <div class="experience-content">
 
+
             <h3>
+
               Infrastructure Project Manager
+
             </h3>
 
+
             <div class="company">
+
               Healthcare & Critical Infrastructure
+
             </div>
 
-            <p>
-
-              Technical planning and multidisciplinary coordination
-              for hospital environments including network
-              infrastructure, structured cabling, fiber optics,
-              electronic security, power continuity and
-              data center infrastructure.
-
-            </p>
 
             <p>
 
-              Projects included Hospital Marco Vinicio Iza,
-              Hospital Gustavo Domínguez, Hospital de Piñas
-              and Hospital Básico El Carmen.
+              Technical planning, multidisciplinary coordination
+              and infrastructure delivery for hospital and
+              mission-critical environments.
 
             </p>
+
+
+            <p>
+
+              Experience includes network infrastructure,
+              fiber optics, data center systems,
+              electronic security and power continuity.
+
+            </p>
+
 
           </div>
 
         </div>
+
 
       </div>
 
     </section>
 
 
-    <!-- =====================================
-         CAREER HIGHLIGHTS
-    ====================================== -->
+
+    <!-- =========================================================
+         SELECTED EXPERIENCE
+    ========================================================== -->
 
     <section>
 
       <div class="container">
 
+
         <div class="section-label">
-          05 / Selected Engineering Experience
+          05 / Selected Experience
         </div>
 
+
         <h2 class="section-title">
-          Career highlights
+
+          Engineering experience with measurable scale
+
         </h2>
 
 
-        <div class="highlight-grid">
+        <div class="highlights-grid">
 
 
-          <div class="highlight">
-
-            <h3>
-              Data Center & Critical Infrastructure
-            </h3>
-
-            <p>
-
-              Design, deployment and operation of infrastructure
-              combining networking, compute, storage, security,
-              power continuity and resilience.
-
-            </p>
-
-          </div>
-
-
-          <div class="highlight">
-
-            <h3>
-              Cybersecurity & SOC
-            </h3>
-
-            <p>
-
-              Implementation of cybersecurity controls,
-              secure network architectures and open-source
-              SOC monitoring and incident-response capabilities.
-
-            </p>
-
-          </div>
-
-
-          <div class="highlight">
+          <div class="highlight-card">
 
             <h3>
               Fleet Telemetry
@@ -1381,59 +2112,99 @@
 
             <p>
 
-              Deployment of fleet telemetry systems for
-              distribution operations at Arca Continental,
-              enabling real-time vehicle monitoring.
+              Deployment of fleet telemetry systems supporting
+              real-time monitoring of distribution vehicles
+              for operational environments.
 
             </p>
 
           </div>
 
 
-          <div class="highlight">
+
+          <div class="highlight-card">
 
             <h3>
-              Nationwide Infrastructure Migration
+              Nationwide Technology Migration
             </h3>
 
             <p>
 
-              Led migration of electronic security systems
-              across 73 Banco Pichincha branches nationwide.
+              Led the migration of electronic security systems
+              across 73 bank branches nationwide,
+              improving standardization and operational security.
 
             </p>
 
           </div>
 
 
-          <div class="highlight">
+
+          <div class="highlight-card">
 
             <h3>
-              Cold Chain & IoT
+              IoT & Operational Monitoring
             </h3>
 
             <p>
 
-              Engineering of cold-chain monitoring concepts
-              integrating IoT sensors, GPS telemetry,
-              analytics and operational traceability.
+              Experience integrating sensor data,
+              GPS information, telemetry and analytics
+              to provide operational traceability.
 
             </p>
 
           </div>
 
 
-          <div class="highlight">
+
+          <div class="highlight-card">
 
             <h3>
-              Research & Microelectronics
+              Critical Infrastructure
             </h3>
 
             <p>
 
-              Research experience involving integrated
-              electronic systems, data compression electronics,
-              ASIC-related control systems and microelectronics.
+              Engineering and coordination of technology systems
+              for healthcare, industrial, enterprise
+              and public-sector environments.
+
+            </p>
+
+          </div>
+
+
+
+          <div class="highlight-card">
+
+            <h3>
+              Data Center Operations
+            </h3>
+
+            <p>
+
+              Design and operation of infrastructure combining
+              networking, computing, storage, security,
+              power and operational resilience.
+
+            </p>
+
+          </div>
+
+
+
+          <div class="highlight-card">
+
+            <h3>
+              Cybersecurity & Reliability
+            </h3>
+
+            <p>
+
+              Security architecture, SOC capabilities,
+              network segmentation, incident management
+              and ISO/IEC 27001-aligned controls.
 
             </p>
 
@@ -1447,159 +2218,190 @@
     </section>
 
 
-    <!-- =====================================
+
+    <!-- =========================================================
          EDUCATION
-    ====================================== -->
+    ========================================================== -->
 
     <section id="education">
 
       <div class="container">
 
+
         <div class="section-label">
           06 / Education
         </div>
 
+
         <h2 class="section-title">
-          Academic Background
+
+          Academic background
+
         </h2>
 
 
+
         <div class="education-item">
 
+
           <h3>
+
             M.Eng. in Digital Electronic Systems Engineering
+
           </h3>
 
+
           <div class="education-place">
+
             Universitat Politècnica de València
+
           </div>
 
+
           <div class="education-meta">
+
             Valencia, Spain · 2018
+
           </div>
+
 
         </div>
 
 
+
         <div class="education-item">
 
+
           <h3>
+
             Research Scholarship in Microelectronics
+
           </h3>
 
+
           <div class="education-place">
+
             Polytechnique Montréal
+
           </div>
+
 
           <div class="education-meta">
+
             Analog & Mixed-Signal Electronics
+
           </div>
 
+
         </div>
+
 
 
         <div class="education-item">
 
+
           <h3>
+
             Electronics Engineering in Automation and Control
+
           </h3>
 
+
           <div class="education-place">
+
             Universidad de las Fuerzas Armadas ESPE
+
           </div>
+
 
           <div class="education-meta">
+
             Ecuador · 2006
+
           </div>
 
+
         </div>
+
 
       </div>
 
     </section>
 
 
-    <!-- =====================================
-         CURRENT DEVELOPMENT
-    ====================================== -->
+
+    <!-- =========================================================
+         RESEARCH
+    ========================================================== -->
 
     <section>
 
       <div class="container">
 
+
         <div class="section-label">
-          07 / Current Development
+          07 / Research
         </div>
 
+
         <h2 class="section-title">
-          Expanding the engineering stack
+
+          Research & technical background
+
         </h2>
+
 
         <p class="section-intro">
 
-          Current technical development is focused on connecting
-          my existing background in electronics, infrastructure
-          and IoT with modern data engineering and intelligent
-          systems.
+          Academic and engineering work involving advanced electronic
+          systems, microelectronics and scientific instrumentation.
 
         </p>
 
 
-        <div class="highlight-grid">
+        <div class="research-grid">
 
 
-          <div class="highlight">
+          <div class="research-card">
 
             <h3>
-              Data Engineering
+
+              PETALO / NEXT Project
+
             </h3>
 
+
             <p>
-              Data pipelines, databases, operational data
-              architectures and analytics engineering.
+
+              Integration of a data compression system into
+              the readout electronics of the PETALO project
+              in Valencia, related to positron-emission
+              instrumentation based on liquid xenon.
+
             </p>
+
 
           </div>
 
 
-          <div class="highlight">
+
+          <div class="research-card">
 
             <h3>
-              Machine Learning
+
+              Polytechnique Montréal
+
             </h3>
 
-            <p>
-              Applied machine learning for operational,
-              logistics and physical-system problems.
-            </p>
-
-          </div>
-
-
-          <div class="highlight">
-
-            <h3>
-              Edge Intelligence
-            </h3>
 
             <p>
-              Connecting sensors, embedded systems,
-              edge computing and intelligent analytics.
+
+              Design and development of control systems
+              for integrated ASIC-based power supplies
+              within the PolyStim Neurotechnologies Lab.
+
             </p>
 
-          </div>
-
-
-          <div class="highlight">
-
-            <h3>
-              Logistics Intelligence
-            </h3>
-
-            <p>
-              Data, geospatial analytics, IoT telemetry
-              and decision-support systems for logistics.
-            </p>
 
           </div>
 
@@ -1611,41 +2413,54 @@
     </section>
 
 
-    <!-- =====================================
+
+    <!-- =========================================================
          CONTACT
-    ====================================== -->
+    ========================================================== -->
 
     <section id="contact">
 
       <div class="container">
 
+
         <div class="contact-box">
 
+
           <div class="section-label">
+
             Contact
+
           </div>
 
+
           <h2>
-            Let's build systems that
-            connect data with the real world.
+
+            Open to remote Data Engineering,
+            Data Science and ML Engineering opportunities.
+
           </h2>
+
 
           <p>
 
-            Open to conversations involving engineering,
-            data infrastructure, intelligent systems,
-            IoT, cybersecurity and technology projects.
+            Interested in opportunities where data engineering,
+            analytics and machine learning interact with
+            operational systems, logistics, IoT or
+            other real-world environments.
 
           </p>
 
 
           <div class="buttons">
 
+
             <a
               class="button button-primary"
               href="mailto:rpazmino@puzzlehumans.com"
             >
+
               rpazmino@puzzlehumans.com
+
             </a>
 
 
@@ -1653,10 +2468,13 @@
               class="button button-secondary"
               href="https://github.com/puzzlehumans"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
             >
+
               GitHub
+
             </a>
+
 
           </div>
 
@@ -1666,22 +2484,39 @@
 
     </section>
 
+
   </main>
 
 
-  <!-- =====================================
+
+  <!-- =========================================================
        FOOTER
-  ====================================== -->
+  ========================================================== -->
 
   <footer>
 
-    <div class="container">
+    <div class="container footer-inner">
 
-      © 2026 Rommel Pazmiño · Engineering Portfolio
+
+      <div>
+
+        © 2026 Rommel Pazmiño
+
+      </div>
+
+
+      <div>
+
+        Data Engineering · Data Science · Machine Learning
+
+      </div>
+
 
     </div>
 
   </footer>
 
+
 </body>
+
 </html>
