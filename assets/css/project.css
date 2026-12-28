@@ -233,3 +233,7 @@ footer.site-footer { padding: 2rem 0; border-top: 1px solid var(--border); color
 }
 .gallery .wide .figure { max-width: 802px; margin: 0 auto; }
 .gallery .figure img.tall { width: auto; max-height: 440px; margin: 0 auto; }
+.data-table { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 620px; }
+.data-table th { text-align: left; font-family: var(--mono); font-size: .74rem; letter-spacing: .05em; text-transform: uppercase; color: var(--text-faint); font-weight: 500; padding: .5rem .6rem; border-bottom: 1px solid var(--border-strong); }
+.data-table td { padding: .6rem; color: var(--text-muted); border-bottom: 1px solid var(--border); vertical-align: top; }
+.data-table tr:last-child td { border-bottom: none; }
