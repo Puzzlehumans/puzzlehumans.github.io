@@ -245,7 +245,6 @@
       background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem;
       display: grid; grid-template-columns: 1fr 1.6fr; gap: 2rem;
     }
-    .project.featured { border-color: var(--accent-line); }
     .project-meta .label {
       display: inline-block; font-family: var(--mono); font-size: .72rem; letter-spacing: .05em; text-transform: uppercase;
       color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: .2rem .65rem; margin-bottom: .9rem;
@@ -641,41 +640,6 @@
 
         <div class="projects">
 
-          <article class="project featured reveal" aria-labelledby="p1">
-            <div class="project-meta">
-              <span class="label">Data analytics · Jan 2026</span>
-              <h3 id="p1">Logistics Data Analytics</h3>
-              <p class="client">Synlab · delivered through PuzzleHumans</p>
-              <p class="availability"><svg aria-hidden="true"><use href="#i-lock"/></svg>Client project. Code and data are confidential and not publicly available.</p>
-            </div>
-            <div class="project-body">
-              <dl>
-                <div>
-                  <dt>Problem</dt>
-                  <dd>Logistics traceability needed historical geolocation and GPS route data that could be queried, trusted and related to environmental conditions along each route.</dd>
-                </div>
-                <div>
-                  <dt>Approach</dt>
-                  <dd>
-                    <ul>
-                      <li>Integrated data from multiple sources through APIs.</li>
-                      <li>Queried, organized and validated historical route data in relational and spatial databases.</li>
-                      <li>Implemented extraction, transformation and validation (ETL) processes.</li>
-                      <li>Correlated route data with environmental variables using Python and SQL.</li>
-                    </ul>
-                  </dd>
-                </div>
-                <div>
-                  <dt>Technologies</dt>
-                  <dd><ul class="chips"><li class="chip">Python</li><li class="chip">SQL</li><li class="chip">PostgreSQL</li><li class="chip">PostGIS</li><li class="chip">APIs</li><li class="chip">ETL</li></ul></dd>
-                </div>
-                <div>
-                  <dt>Outcome</dt>
-                  <dd>Validated route information to support logistics monitoring and decision-making.</dd>
-                </div>
-              </dl>
-            </div>
-          </article>
 
           <!-- Project with its own page. To add another: copy this <article>,
                point it to projects/<id>.html and assets/projects/<id>/. -->
@@ -715,63 +679,7 @@
             </div>
           </article>
 
-          <article class="project reveal" aria-labelledby="p2">
-            <div class="project-meta">
-              <span class="label">IoT · Pilot</span>
-              <h3 id="p2">Cold-Chain Monitoring for Clinical Samples</h3>
-              <p class="client">Synlab pilot · PuzzleHumans</p>
-              <p class="availability"><svg aria-hidden="true"><use href="#i-lock"/></svg>Client project. Not publicly available.</p>
-            </div>
-            <div class="project-body">
-              <dl>
-                <div>
-                  <dt>Problem</dt>
-                  <dd>Clinical samples in transport need traceability of location and transport conditions.</dd>
-                </div>
-                <div>
-                  <dt>Approach</dt>
-                  <dd>An IoT platform integrating SpotSee sensors, GPS devices and the Traccar tracking platform.</dd>
-                </div>
-                <div>
-                  <dt>Technologies</dt>
-                  <dd><ul class="chips"><li class="chip">IoT</li><li class="chip">SpotSee sensors</li><li class="chip">GPS</li><li class="chip">Traccar</li></ul></dd>
-                </div>
-                <div>
-                  <dt>Outcome</dt>
-                  <dd>Sample traceability, analytics and reporting during the pilot.</dd>
-                </div>
-              </dl>
-            </div>
-          </article>
 
-          <article class="project reveal" aria-labelledby="p3">
-            <div class="project-meta">
-              <span class="label">Telemetry</span>
-              <h3 id="p3">Fleet Telemetry</h3>
-              <p class="client">Arca Continental · as subcontractor</p>
-              <p class="availability"><svg aria-hidden="true"><use href="#i-lock"/></svg>Client project. Not publicly available.</p>
-            </div>
-            <div class="project-body">
-              <dl>
-                <div>
-                  <dt>Problem</dt>
-                  <dd>Distribution operations needed visibility of delivery trucks while on the road.</dd>
-                </div>
-                <div>
-                  <dt>Approach</dt>
-                  <dd>Deployment of fleet telemetry systems on distribution vehicles.</dd>
-                </div>
-                <div>
-                  <dt>Technologies</dt>
-                  <dd><ul class="chips"><li class="chip">Fleet telemetry</li><li class="chip">GPS</li></ul></dd>
-                </div>
-                <div>
-                  <dt>Outcome</dt>
-                  <dd>Real-time monitoring of distribution trucks.</dd>
-                </div>
-              </dl>
-            </div>
-          </article>
 
           <article class="project reveal" aria-labelledby="p4">
             <div class="project-meta">
