@@ -266,6 +266,24 @@
     }
     .projects-note { margin-top: 1.5rem; font-size: .9rem; color: var(--text-faint); }
 
+    /* Project cards that link to a dedicated page (projects/<id>.html) */
+    .pc-card {
+      position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; display: grid; grid-template-columns: 1.05fr 1.2fr; transition: border-color .2s ease;
+    }
+    .pc-card:hover, .pc-card:focus-within { border-color: var(--accent-line); }
+    .pc-cover { margin: 0; background: #050d1a; border-right: 1px solid var(--border); }
+    .pc-cover img { width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; }
+    .pc-body { padding: 2rem; display: flex; flex-direction: column; }
+    .pc-body h3 { font-size: 1.3rem; margin-bottom: .4rem; }
+    .pc-body .client { color: var(--text-muted); font-size: .95rem; margin-bottom: .9rem; }
+    .pc-body .summary { color: var(--text-muted); font-size: .97rem; }
+    .pc-body .chips { margin: .25rem 0 1.4rem; }
+    .pc-foot { margin-top: auto; display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: center; justify-content: space-between; }
+    .pc-foot .availability { font-size: .82rem; color: var(--text-faint); margin: 0; }
+    .pc-link::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+    .pc-link svg { width: 16px; height: 16px; }
+
     /* Experience timeline */
     .timeline { list-style: none; position: relative; margin: 0 0 0 .4rem; padding: 0; }
     .timeline::before { content: ""; position: absolute; left: 0; top: .5rem; bottom: .5rem; width: 1px; background: var(--border-strong); }
@@ -363,6 +381,8 @@
       .hero-grid { gap: 2.5rem; }
       .cards, .edu-grid { grid-template-columns: repeat(2, 1fr); }
       .project { grid-template-columns: 1fr; gap: 1.25rem; }
+      .pc-card { grid-template-columns: 1fr; }
+      .pc-cover { border-right: none; border-bottom: 1px solid var(--border); }
       .flow ol { grid-template-columns: 1fr; }
       .flow li, .flow li:first-child, .flow li:last-child { border-radius: 0; border-left: 1px solid var(--border); }
       .flow li:first-child { border-radius: var(--radius) var(--radius) 0 0; }
@@ -386,6 +406,7 @@
       .hero { padding: 3.25rem 0 4rem; }
       .cards, .edu-grid, .cert-groups { grid-template-columns: 1fr; }
       .project { padding: 1.5rem; }
+      .pc-body { padding: 1.5rem; }
       .contact-box { padding: 1.5rem 1.1rem; gap: 2rem; }
       .contact-list a, .contact-list .static { padding: .85rem .9rem; gap: .75rem; }
       .contact-list .val { font-size: .9rem; }
@@ -426,6 +447,7 @@
     <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-4.95c0-1.18-.02-2.7-1.65-2.7-1.65 0-1.9 1.29-1.9 2.62V21h-4z"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49l-.01-1.7c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.93.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.7.12 2.5.34 1.9-1.33 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.64 1.03 2.76 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9l-.01 2.81c0 .27.18.6.69.49A10.24 10.24 0 0 0 22 12.23C22 6.58 17.52 2 12 2z"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></symbol>
   </svg>
 
@@ -652,6 +674,26 @@
                   <dd>Validated route information to support logistics monitoring and decision-making.</dd>
                 </div>
               </dl>
+            </div>
+          </article>
+
+          <!-- Project with its own page. To add another: copy this <article>,
+               point it to projects/<id>.html and assets/projects/<id>/. -->
+          <article class="pc-card reveal" aria-labelledby="pc-mobile-monitoring">
+            <figure class="pc-cover">
+              <img src="assets/projects/mobile-monitoring/track-playback-route.webp" width="800" height="423" loading="lazy" decoding="async"
+                   alt="Monitoring platform showing a truck's route on a map next to four synchronized in-vehicle camera feeds">
+            </figure>
+            <div class="pc-body">
+              <div class="project-meta"><span class="label">Fleet telemetry · Video &amp; GPS</span></div>
+              <h3 id="pc-mobile-monitoring">Mobile Monitoring &amp; Operational Intelligence</h3>
+              <p class="client">Distribution fleet of Arca Continental · as subcontractor</p>
+              <p class="summary">On-board video, GPS tracking and event monitoring for distribution trucks, managed from a central platform: live multi-camera view, map tracking, driver-behavior alarms, route playback and fleet statistics.</p>
+              <ul class="chips"><li class="chip">GPS tracking</li><li class="chip">On-board video</li><li class="chip">Event &amp; alarm monitoring</li><li class="chip">Fleet statistics</li><li class="chip">HikCentral Professional</li></ul>
+              <div class="pc-foot">
+                <p class="availability">Client project. Full presentation with screenshots.</p>
+                <a class="btn btn-primary pc-link" href="projects/mobile-monitoring.html">Explore project<span class="visually-hidden">: Mobile Monitoring &amp; Operational Intelligence</span><svg aria-hidden="true"><use href="#i-right"/></svg></a>
+              </div>
             </div>
           </article>
 

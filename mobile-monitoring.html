@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mobile Monitoring &amp; Operational Intelligence · Rommel Pazmiño</title>
+  <meta name="description" content="Fleet video and GPS monitoring project for distribution trucks: live multi-camera view, map tracking, driver-behavior alarms, route playback and fleet statistics on a central platform.">
+  <meta name="author" content="Rommel Daniel Pazmiño Ibarra">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0a1628">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Mobile Monitoring &amp; Operational Intelligence · Rommel Pazmiño">
+  <meta property="og:description" content="On-board video, GPS tracking and event monitoring for a distribution fleet, managed from a central platform.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1628'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%232dd4bf'%3ERP%3C/text%3E%3C/svg%3E">
+  <!-- Shared project-page template styles -->
+  <link rel="stylesheet" href="../assets/css/project.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Site">
+      <a class="brand" href="../index.html" aria-label="Rommel Pazmiño, portfolio home">
+        <span class="brand-mark" aria-hidden="true">RP</span>
+        <span class="name">Rommel Pazmiño</span>
+      </a>
+      <a class="back-link" href="../index.html#projects"><svg aria-hidden="true"><use href="#i-left"/></svg>Back to Portfolio</a>
+    </nav>
+  </header>
+
+  <nav class="subnav" aria-label="On this page">
+    <div class="container">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#technology">Data &amp; technology</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#contribution">Contribution</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ======================= PROJECT HERO ======================= -->
+    <section class="p-hero" aria-labelledby="project-title">
+      <div class="container">
+        <p class="crumbs"><a href="../index.html">Portfolio</a> / <a href="../index.html#projects">Projects</a> / Mobile Monitoring</p>
+        <div class="p-hero-grid">
+          <div>
+            <span class="label">Fleet telemetry · Video &amp; GPS</span>
+            <h1 id="project-title">Mobile Monitoring &amp; Operational Intelligence</h1>
+            <p class="client">Distribution fleet of Arca Continental · as subcontractor</p>
+            <p class="lead">On-board video, GPS tracking and event monitoring for distribution trucks, managed from a central platform: live multi-camera view, map tracking, driver-behavior alarms, route playback and fleet statistics.</p>
+            <ul class="chips" aria-label="Technologies">
+              <li class="chip">GPS tracking</li><li class="chip">On-board video</li><li class="chip">Event &amp; alarm monitoring</li>
+              <li class="chip">Fleet statistics</li><li class="chip">HikCentral Professional</li>
+            </ul>
+            <dl class="facts">
+              <div><dt>Client</dt><dd>Arca Continental distribution trucks (Guayaquil and Quito)</dd></div>
+              <div><dt>My role</dt><dd>Deployment of the fleet telemetry system, as subcontractor</dd></div>
+              <div><dt>Platform</dt><dd>HikCentral Professional, On-Board Monitoring module</dd></div>
+              <div><dt>Documentation</dt><dd>Project presentation with platform screenshots (Nov 2023)</dd></div>
+            </dl>
+          </div>
+          <figure class="p-hero-cover">
+            <img src="../assets/projects/mobile-monitoring/track-playback-route.webp" width="800" height="423"
+                 alt="Monitoring platform showing a truck's route on a map next to four synchronized in-vehicle camera feeds">
+            <figcaption>Route playback: a truck's historical track on the map with synchronized video from its cameras.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= OVERVIEW ======================= -->
+    <section class="p-section" id="overview" aria-labelledby="h-overview">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Overview</span>
+          <h2 id="h-overview">Seeing the fleet while it operates</h2>
+        </div>
+        <div class="prose">
+          <p>A mobile monitoring solution for a distribution truck fleet that combines <strong>satellite (GPS) tracking</strong> with <strong>on-board video and telemetry</strong>. Each vehicle carries cameras and a mobile video recorder, and a central platform receives location, video and events, so the operation can be supervised from one place.</p>
+          <p>The documentation shows the platform in use with the trucks organized by regional fleet, live video and map tracking, geolocated alarms, route playback, and weekly statistics on GPS data, mileage, driving time and events.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= PROBLEM ======================= -->
+    <section class="p-section alt" id="problem" aria-labelledby="h-problem">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Problem</span>
+          <h2 id="h-problem">What the operation was missing</h2>
+          <p>The project presentation frames the starting situation in three areas.</p>
+        </div>
+        <div class="cols-3">
+          <div class="box">
+            <h3>Supervision</h3>
+            <ul><li>Not enough storage</li><li>No real-time video</li></ul>
+          </div>
+          <div class="box">
+            <h3>Safety</h3>
+            <ul><li>No assistance for the driver</li><li>Bad driving habits that are hard to detect and correct</li></ul>
+          </div>
+          <div class="box">
+            <h3>Operations</h3>
+            <ul><li>No video backup plan</li><li>No data statistics</li></ul>
+          </div>
+        </div>
+
+        <h3 class="sub-h">Objectives by user group <span class="ev ev-proposed">Proposed</span></h3>
+        <div class="cols-3">
+          <div class="box">
+            <h3>Drivers</h3>
+            <ul><li>Safe-driving reminders</li><li>SOS call for emergency help</li></ul>
+          </div>
+          <div class="box">
+            <h3>Security team</h3>
+            <ul><li>Intuitive monitoring of all vehicles</li><li>Fast alarm response</li></ul>
+          </div>
+          <div class="box">
+            <h3>Management</h3>
+            <ul><li>Evaluation of driver performance</li><li>Improvement of operations</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= APPROACH ======================= -->
+    <section class="p-section" id="approach" aria-labelledby="h-approach">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Technical approach</span>
+          <h2 id="h-approach">From an event on the road to an operator's action</h2>
+          <p>The operational workflow, as shown across the platform screens.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>Capture on the vehicle</strong>Cameras record the road and the cabin to an on-board mobile video recorder. Each channel carries the truck's GPS coordinates and speed.</li>
+          <li><strong>Detect events</strong>Events such as distraction, video tampering, collision, forward collision warning or an emergency alarm are generated for the vehicle.</li>
+          <li><strong>Centralize</strong>Position, video and events reach the central platform, where trucks are organized by client and regional fleet.</li>
+          <li><strong>Review the alarm</strong>Each alarm opens with its device, speed, coordinates, time, map location and video clip.</li>
+          <li><strong>Act</strong>The operator sets priority and category, then acknowledges, forwards, emails the alarm or opens two-way audio with the vehicle.</li>
+          <li><strong>Analyze</strong>Routes are played back with synchronized video, alarms are searched and trended, and fleet statistics are reviewed by week.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ======================= ARCHITECTURE ======================= -->
+    <section class="p-section alt" id="architecture" aria-labelledby="h-architecture">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Architecture</span>
+          <h2 id="h-architecture">Three layers: vehicle, platform, operator</h2>
+        </div>
+        <div class="cols-2">
+          <figure class="figure">
+            <img src="../assets/projects/mobile-monitoring/in-vehicle-components.webp" width="1000" height="822" loading="lazy" decoding="async"
+                 alt="Cutaway diagram of a bus showing an exterior camera, an interior dome camera, a panic button, an intercom, a mobile video recorder and a driver monitor">
+            <figcaption>In-vehicle components from the project presentation: exterior and interior cameras, mobile video recorder, panic button, intercom and driver monitor. <span class="ev ev-conceptual">Conceptual</span></figcaption>
+          </figure>
+          <ol class="layers">
+            <li><span class="tag">Layer 1 · Vehicle</span><strong>Field devices</strong><span class="d">Cameras, mobile video recorder, panic button, intercom and monitor installed in each truck.</span></li>
+            <li><span class="tag">Data</span><strong>Position, video and events</strong><span class="d">GPS coordinates and speed on every channel, recorded video, and safety events per vehicle.</span></li>
+            <li><span class="tag">Layer 2 · Platform</span><strong>HikCentral Professional, On-Board Monitoring</strong><span class="d">Fleet hierarchy (client, regional fleet, vehicle), live view, map tracking, alarm center, event search, statistics and reports.</span></li>
+            <li><span class="tag">Layer 3 · Operator</span><strong>Monitoring and response</strong><span class="d">Alarm review and acknowledgement, forwarding, email and two-way audio, route playback and reporting.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= CAPABILITIES ======================= -->
+    <section class="p-section" id="capabilities" aria-labelledby="h-capabilities">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Capabilities</span>
+          <h2 id="h-capabilities">What the platform does</h2>
+          <p>Each capability is labeled by the evidence in the project documentation.</p>
+        </div>
+        <p class="legend">
+          <span><span class="ev ev-demonstrated">Demonstrated</span> shown working in screenshots</span>
+          <span><span class="ev ev-conceptual">Conceptual</span> shown as a diagram</span>
+          <span><span class="ev ev-proposed">Proposed</span> stated as an objective</span>
+        </p>
+        <ul class="caps">
+          <li class="cap"><div class="cap-top"><strong>Live multi-camera view</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Simultaneous camera channels per truck, selected from the fleet tree.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Real-time map tracking with video</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>The tracked truck on the map next to its live camera feeds.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Driver-behavior and safety alarms</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Distraction, video tampering, collision, forward collision warning and emergency alarm events.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Alarm detail and handling</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Location, speed, time and video clip per alarm; priority, category, acknowledge, forward, email and two-way audio.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Route playback</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Historical track on the map with speed and a recorded-video timeline.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Event and alarm analytics</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Daily alarm trend, top alarm categories and areas, and a filterable event search with export.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Fleet statistics and reports</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>GPS records, driving distance, driving duration, speeding, driving events and device online rate.</p></li>
+          <li class="cap"><div class="cap-top"><strong>In-vehicle hardware layout</strong><span class="ev ev-conceptual">Conceptual</span></div><p>Cameras, mobile recorder, panic button, intercom and monitor shown in a component diagram.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Safe-driving reminders and SOS call</strong><span class="ev ev-proposed">Proposed</span></div><p>Listed as driver benefits. The emergency alarm category does appear in the analytics screen.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Driver performance evaluation</strong><span class="ev ev-proposed">Proposed</span></div><p>Listed as a management objective, supported by the driving event and statistics reports.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================= DATA & TECHNOLOGY ======================= -->
+    <section class="p-section alt" id="technology" aria-labelledby="h-technology">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Data &amp; technology</span>
+          <h2 id="h-technology">The data behind the monitoring</h2>
+        </div>
+        <div class="cols-2">
+          <div class="box">
+            <h3>Data sources</h3>
+            <ul>
+              <li>GPS position and speed from each truck</li>
+              <li>Video from multiple in-vehicle camera channels, recorded on board</li>
+              <li>Safety events generated on the vehicle</li>
+              <li>Device status (online and offline)</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Processing and monitoring</h3>
+            <ul>
+              <li>Events geolocated, time-stamped and linked to their video clips</li>
+              <li>Alarms classified by priority, category and status</li>
+              <li>Search by time, area and trigger, with export</li>
+              <li>Aggregation into daily trends, top categories and areas, and 7-day statistics</li>
+            </ul>
+          </div>
+        </div>
+        <h3 class="sub-h">Technologies and platforms</h3>
+        <ul class="chips">
+          <li class="chip">HikCentral Professional (On-Board Monitoring)</li><li class="chip">GPS</li><li class="chip">In-vehicle cameras</li>
+          <li class="chip">Mobile video recorder</li><li class="chip">Panic button</li><li class="chip">Intercom</li><li class="chip">Map-based monitoring</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================= RESULTS ======================= -->
+    <section class="p-section" id="results" aria-labelledby="h-results">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Results</span>
+          <h2 id="h-results">Documented platform activity</h2>
+          <p>Values displayed on the platform's statistics screen for a 7-day window (Nov 19–25, 2023), as captured in the project documentation.</p>
+        </div>
+        <dl class="metrics">
+          <div class="metric"><dt>GPS records</dt><dd>818,224</dd></div>
+          <div class="metric"><dt>Accumulated mileage</dt><dd>15,623.874 km</dd></div>
+          <div class="metric"><dt>Driving duration</dt><dd>35,860 min</dd></div>
+          <div class="metric"><dt>Driving events</dt><dd>9,135</dd></div>
+          <div class="metric"><dt>Device offline events</dt><dd>5,339</dd></div>
+        </dl>
+
+        <h3 class="sub-h">Top alarm categories on one day of the documentation (44 alarms)</h3>
+        <ul class="bars">
+          <li><span>Distraction</span><span class="bar" aria-hidden="true"><span style="width:38.6%"></span></span><span class="n">17</span></li>
+          <li><span>Video tampering</span><span class="bar" aria-hidden="true"><span style="width:25%"></span></span><span class="n">11</span></li>
+          <li><span>Collision</span><span class="bar" aria-hidden="true"><span style="width:20.5%"></span></span><span class="n">9</span></li>
+          <li><span>Forward collision warning</span><span class="bar" aria-hidden="true"><span style="width:13.6%"></span></span><span class="n">6</span></li>
+          <li><span>Emergency alarm</span><span class="bar" aria-hidden="true"><span style="width:2.3%"></span></span><span class="n">1</span></li>
+        </ul>
+        <p class="note">These figures describe the platform's activity during the documented period. They are not presented as business results of the project.</p>
+      </div>
+    </section>
+
+    <!-- ======================= CONTRIBUTION ======================= -->
+    <section class="p-section alt" id="contribution" aria-labelledby="h-contribution">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Technical contribution</span>
+          <h2 id="h-contribution">What this project shows about my work</h2>
+        </div>
+        <div class="prose">
+          <p><strong>My role, as recorded in my CV:</strong> deployment of the fleet telemetry system for Arca Continental's distribution operations, as a subcontractor, enabling real-time monitoring of delivery trucks.</p>
+          <ul class="bullets">
+            <li><strong>Field-to-platform data path:</strong> devices on moving vehicles, with GPS, video and events reaching a central monitoring platform.</li>
+            <li><strong>Geolocated, time-stamped operational data:</strong> the same kind of data I later analyze with SQL and PostGIS.</li>
+            <li><strong>Monitoring and alarm workflows</strong> that turn raw events into actions for a security or operations team.</li>
+            <li><strong>Fleet-level indicators</strong> (distance, driving time, events, device availability) that support operational decisions.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= GALLERY ======================= -->
+    <section class="p-section" id="gallery" aria-labelledby="h-gallery">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Visual documentation</span>
+          <h2 id="h-gallery">Platform screens</h2>
+          <p>Screenshots from the project presentation. Select an image to open it at full size. Driver faces are blurred for privacy.</p>
+        </div>
+        <ul class="gallery">
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/mobile-monitoring/live-view-multicamera.webp" target="_blank" rel="noopener"><img src="../assets/projects/mobile-monitoring/live-view-multicamera.webp" width="800" height="425" loading="lazy" decoding="async" alt="Live view with five camera channels of one truck, selected from a fleet tree"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Live view: multiple camera channels of one truck, selected from the fleet tree (Guayaquil and Quito trucks).<span class="src">Presentation, page 5</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/mobile-monitoring/live-tracking-map-video.webp" target="_blank" rel="noopener"><img src="../assets/projects/mobile-monitoring/live-tracking-map-video.webp" width="800" height="423" loading="lazy" decoding="async" alt="Map with a tracked truck next to its live camera feeds"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Real-time tracking: the truck's position on the map next to its live camera feeds.<span class="src">Presentation, page 5</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/mobile-monitoring/alarm-map-detection.webp" target="_blank" rel="noopener"><img src="../assets/projects/mobile-monitoring/alarm-map-detection.webp" width="800" height="423" loading="lazy" decoding="async" alt="Map with alarm markers at the position of several trucks"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Alarm detection: alarms shown on the map at the position of each truck.<span class="src">Presentation, page 7</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/mobile-monitoring/track-playback-route.webp" target="_blank" rel="noopener"><img src="../assets/projects/mobile-monitoring/track-playback-route.webp" width="800" height="423" loading="lazy" decoding="async" alt="Route playback with the historical track on a map and four camera feeds"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Route playback: historical track with speed, synchronized video and a recording timeline.<span class="src">Presentation, page 9</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/mobile-monitoring/alarm-detail-distraction.webp" target="_blank" rel="noopener"><img src="../assets/projects/mobile-monitoring/alarm-detail-distraction.webp" width="800" height="544" loading="lazy" decoding="async" alt="Distraction alarm window with device data, map location and blurred in-cabin video"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Distraction alarm: device, speed, coordinates, time, map location and in-cabin video, with handling options. Faces blurred.<span class="src">Presentation, page 6</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/mobile-monitoring/alarm-detail-video-tampering.webp" target="_blank" rel="noopener"><img src="../assets/projects/mobile-monitoring/alarm-detail-video-tampering.webp" width="800" height="549" loading="lazy" decoding="async" alt="Video tampering alarm window with device data, map location and video"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Video tampering alarm: location, speed and video evidence, with priority and acknowledgement.<span class="src">Presentation, page 8</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/mobile-monitoring/event-alarm-analysis.webp" target="_blank" rel="noopener"><img src="../assets/projects/mobile-monitoring/event-alarm-analysis.webp" width="800" height="423" loading="lazy" decoding="async" alt="Event and alarm analysis dashboard with a daily alarm trend and top categories and areas"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Event and alarm analysis: daily trend, top five alarm categories and top alarm areas.<span class="src">Presentation, page 10</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/mobile-monitoring/event-alarm-search.webp" target="_blank" rel="noopener"><img src="../assets/projects/mobile-monitoring/event-alarm-search.webp" width="800" height="424" loading="lazy" decoding="async" alt="Event and alarm search with filters and a table of alarm records"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Event and alarm search: filter by time, area and trigger; priority, event type and status per record.<span class="src">Presentation, page 10</span></figcaption>
+            </figure>
+          </li>
+          <li class="wide">
+            <figure class="figure">
+              <a href="../assets/projects/mobile-monitoring/statistics-reports.webp" target="_blank" rel="noopener"><img src="../assets/projects/mobile-monitoring/statistics-reports.webp" width="800" height="385" loading="lazy" decoding="async" alt="Statistics and reports dashboard with 7-day charts for GPS records, distance, duration, speeding, events and device online rate"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Statistics and reports: 7-day GPS records, driving distance, driving duration, speeding, driving events and device online rate.<span class="src">Presentation, page 11</span></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <nav class="p-end" aria-label="Project navigation">
+    <div class="container">
+      <a class="btn btn-primary" href="../index.html#projects"><svg aria-hidden="true"><use href="#i-left"/></svg>Back to Portfolio</a>
+      <a class="btn" href="../index.html#contact">Contact me</a>
+    </div>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Rommel Daniel Pazmiño Ibarra</div>
+  </footer>
+</body>
+</html>
