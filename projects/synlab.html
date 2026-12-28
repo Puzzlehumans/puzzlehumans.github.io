@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Synlab · Clinical Sample Monitoring &amp; Cold Chain Analytics · Rommel Pazmiño</title>
+  <meta name="description" content="Cold chain monitoring for clinical sample transport: a smart cooler with embedded temperature, humidity, impact and location sensing, and a web platform for route, thermal and impact monitoring, analytics and auditable reports.">
+  <meta name="author" content="Rommel Daniel Pazmiño Ibarra">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0a1628">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Synlab · Clinical Sample Monitoring &amp; Cold Chain Analytics · Rommel Pazmiño">
+  <meta property="og:description" content="Smart cooler and web platform for temperature, route and impact traceability of clinical samples.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1628'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%232dd4bf'%3ERP%3C/text%3E%3C/svg%3E">
+  <!-- Shared project-page template styles -->
+  <link rel="stylesheet" href="../assets/css/project.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Site">
+      <a class="brand" href="../index.html" aria-label="Rommel Pazmiño, portfolio home">
+        <span class="brand-mark" aria-hidden="true">RP</span>
+        <span class="name">Rommel Pazmiño</span>
+      </a>
+      <a class="back-link" href="../index.html#projects"><svg aria-hidden="true"><use href="#i-left"/></svg>Back to Portfolio</a>
+    </nav>
+  </header>
+
+  <nav class="subnav" aria-label="On this page">
+    <div class="container">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#data">Data</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#monitoring">Monitoring</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#contribution">Contribution</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ======================= PROJECT HERO ======================= -->
+    <section class="p-hero" aria-labelledby="project-title">
+      <div class="container">
+        <p class="crumbs"><a href="../index.html">Portfolio</a> / <a href="../index.html#projects">Projects</a> / Synlab</p>
+        <div class="p-hero-grid">
+          <div>
+            <span class="label">IoT · Cold chain · Traceability</span>
+            <h1 id="project-title">Synlab · Clinical Sample Monitoring &amp; Cold Chain Analytics</h1>
+            <p class="client">PuzzleHumans · Smart Cooler and PUZZLE-TRACK platform</p>
+            <p class="lead">A smart cooler with embedded temperature, humidity, impact and location sensing, connected to a web platform that monitors routes, thermal conditions and impacts, and produces analytics and auditable reports for each delivery.</p>
+            <ul class="chips" aria-label="Technologies">
+              <li class="chip">IoT sensing</li><li class="chip">GPS &amp; route tracking</li><li class="chip">Temperature &amp; humidity</li>
+              <li class="chip">Impact detection</li><li class="chip">API integration</li><li class="chip">CSV / PDF reports</li>
+            </ul>
+            <dl class="facts">
+              <div><dt>Context</dt><dd>Transport of clinical samples to laboratories and clinics</dd></div>
+              <div><dt>My role</dt><dd>CTO and founder of PuzzleHumans; presentation prepared by me</dd></div>
+              <div><dt>Components</dt><dd>Smart Cooler, PUZZLE-TRACK web platform, Last Mile mobile app</dd></div>
+              <div><dt>Documentation</dt><dd>Project presentation with platform screenshots (April 2026 data)</dd></div>
+            </dl>
+          </div>
+          <figure class="p-hero-cover">
+            <img src="../assets/projects/synlab/analytics-daily-summary.webp" width="800" height="602"
+                 alt="Analytics screen with daily excursions, time in excursion, minimum, maximum and average temperature, and a temperature-versus-time chart">
+            <figcaption>Analytics: daily executive summary of one device, with temperature indicators and the full temperature series.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= A. OVERVIEW ======================= -->
+    <section class="p-section" id="overview" aria-labelledby="h-overview">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Overview</span>
+          <h2 id="h-overview">Making the cold chain visible and auditable</h2>
+        </div>
+        <div class="prose">
+          <p>Clinical samples travel by courier from collection points to laboratories and clinics, and they must stay within a defined temperature range. The question the project starts from is simple: <strong>how much does it cost to lose a load?</strong></p>
+          <p>The solution combines a <strong>Smart Cooler</strong>, a passive thermal container with an embedded monitoring module, with <strong>PUZZLE-TRACK</strong>, a web platform where each trip's route, temperature, humidity and impacts are monitored, analyzed and reported. A <strong>Last Mile</strong> mobile app records evidence at the delivery point.</p>
+          <p>The goal is real-time traceability of every variable that can compromise a sample, with technical evidence that holds up in an audit.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= B. PROBLEM & OBJECTIVES ======================= -->
+    <section class="p-section alt" id="problem" aria-labelledby="h-problem">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Problem and objectives</span>
+          <h2 id="h-problem">The invisible risk in sample transport</h2>
+          <p>As framed in the project presentation.</p>
+        </div>
+        <div class="cols-2">
+          <div class="box">
+            <h3>Risks during transport</h3>
+            <ul>
+              <li>Loss of the cold chain</li>
+              <li>No real-time traceability</li>
+              <li>Shocks or vibrations that go unnoticed</li>
+              <li>No validated technical evidence for audits</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Impact of losing a load</h3>
+            <ul>
+              <li>Loss of trust in the institution or company</li>
+              <li>Financial impact</li>
+              <li>Scientific impact</li>
+              <li>Regulatory impact</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sub-h">Objectives</h3>
+        <div class="cols-3">
+          <div class="box"><h3>Traceability</h3><ul><li>Guarantee real-time traceability of every transport variable</li></ul></div>
+          <div class="box"><h3>Protection</h3><ul><li>Minimize the invisible risk through the container design and embedded sensing</li></ul></div>
+          <div class="box"><h3>Evidence</h3><ul><li>Turn a cooler that only cools into one that monitors and certifies, with auditable reports</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= C. ARCHITECTURE ======================= -->
+    <section class="p-section" id="architecture" aria-labelledby="h-architecture">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Technical architecture</span>
+          <h2 id="h-architecture">Container, platform and last mile</h2>
+        </div>
+        <div class="cols-2">
+          <figure class="figure">
+            <img src="../assets/projects/synlab/smart-cooler-components.webp" width="960" height="900" loading="lazy" decoding="async"
+                 alt="Open Smart Cooler with labels for the multilayer polypropylene insulation, the embedded monitoring module and the carbon fiber internal structure">
+            <figcaption>Smart Cooler: multilayer polypropylene thermal insulation, embedded monitoring module and high-strength carbon fiber internal structure.</figcaption>
+          </figure>
+          <ol class="layers">
+            <li><span class="tag">Layer 1 · Container</span><strong>Smart Cooler</strong><span class="d">Passive thermal conservation: ultra-thin −20 °C refrigerant packs around a separate sample compartment, insulation and a plastic box, a sealed lid and waterproof fabric.</span></li>
+            <li><span class="tag">Layer 2 · Embedded electronics</span><strong>Monitoring module</strong><span class="d">Temperature, humidity and impact sensing and exact location, with an internal continuous data logger.</span></li>
+            <li><span class="tag">Layer 3 · Platform</span><strong>PUZZLE-TRACK web platform</strong><span class="d">Monitoring, Impacts, Analytics and Last Mile modules, a database that keeps operating variables for 2 years, and API integration with external systems.</span></li>
+            <li><span class="tag">Layer 4 · Field and users</span><strong>Last Mile app and operations team</strong><span class="d">Couriers record delivery evidence on a phone app. Operations and quality teams review routes, excursions, impacts and reports.</span></li>
+          </ol>
+        </div>
+        <p class="note">The presentation does not describe how data travels from the cooler to the platform (network or protocol), so that link is not detailed here.</p>
+      </div>
+    </section>
+
+    <!-- ======================= D. DATA ======================= -->
+    <section class="p-section alt" id="data" aria-labelledby="h-data">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Data integration and processing</span>
+          <h2 id="h-data">From sensor readings to a per-trip record</h2>
+        </div>
+        <div class="cols-2">
+          <div class="box">
+            <h3>Data sources</h3>
+            <ul>
+              <li>Temperature and humidity from the embedded module</li>
+              <li>Impact magnitude in G, with date and time</li>
+              <li>GPS location, routes, stops, distance and speed</li>
+              <li>Delivery evidence from the Last Mile app: shipment QR code, photo, GPS coordinates of the delivery point and comments</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Processing and integration</h3>
+            <ul>
+              <li>Internal data logger recording every 15 minutes, with 1 year of history and PDF download</li>
+              <li>Platform database storing operating variables, with 2-year retention</li>
+              <li>Routes split into trips, with stops detected and timed</li>
+              <li>Thermal points consolidated per trip: client, start, arrival and record time, last temperature and humidity, distance and maximum speed</li>
+              <li>Impacts classified by severity (high or critical) and enriched with a probable cause and an operational note</li>
+              <li>Integration with external systems through an API, and export to CSV and PDF</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= E. CAPABILITIES ======================= -->
+    <section class="p-section" id="capabilities" aria-labelledby="h-capabilities">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Main capabilities</span>
+          <h2 id="h-capabilities">What the solution does</h2>
+          <p>Each capability is labeled by the evidence in the project presentation.</p>
+        </div>
+        <p class="legend">
+          <span><span class="ev ev-demonstrated">Demonstrated</span> shown in a screenshot or photo</span>
+          <span><span class="ev ev-proposed">Described</span> stated in the presentation, not shown</span>
+        </p>
+        <ul class="caps">
+          <li class="cap"><div class="cap-top"><strong>Daily operational monitoring</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Per-device daily summary: total distance, maximum speed, thermal stability and average temperature.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Route map with stops</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>The courier's actual route by trip, with stops showing time, start, end and distance.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Thermal points per trip</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Consolidated table of temperature and humidity at each delivery, with times, distance and speed.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Daily cold chain report</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Thermal evaluation against the target range, compliance result, technical conclusion and the day's temperature chart, in CSV and PDF.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Impact map and detail</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>High and critical impacts on the map, with magnitude in G, time, probable cause and operational note.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Analytics and executive summary</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Excursions, time in excursion, minimum, maximum and average temperature, stability, conformity status and probable cause.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Last Mile delivery evidence</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Mobile app with login and a guided flow: scan the QR code, take a photo, capture the GPS location and add a comment.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Smart Cooler container</strong><span class="ev ev-demonstrated">Demonstrated</span></div><p>Photographed physical container with insulation, refrigerant packs, internal structure and the embedded module.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Smart alerts</strong><span class="ev ev-proposed">Described</span></div><p>Temperature out of range, impact detected and route deviation. Improper opening and critical tilt are also listed.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Device status indicators</strong><span class="ev ev-proposed">Described</span></div><p>Battery level and network status, listed among the cooler's main functions.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================= F. MONITORING ======================= -->
+    <section class="p-section alt" id="monitoring" aria-labelledby="h-monitoring">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Monitoring and operational intelligence</span>
+          <h2 id="h-monitoring">Turning readings into decisions</h2>
+          <p>How temperature, location, time and events are used, according to the presentation.</p>
+        </div>
+        <div class="cols-2">
+          <div>
+            <h3 class="sub-h" style="margin-top:0">Thermal excursion protocol</h3>
+            <ol class="steps">
+              <li><strong>Detect</strong>Temperature above 8 °C for more than 15 minutes.</li>
+              <li><strong>Notify</strong>A technician is notified.</li>
+              <li><strong>Evaluate</strong>The sample's stability is evaluated.</li>
+              <li><strong>Decide</strong>The load is accepted or rejected.</li>
+              <li><strong>Record</strong>The incident is registered.</li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="sub-h" style="margin-top:0">Procedure document and delivery control</h3>
+            <div class="box">
+              <ul>
+                <li>Defined thermal range, measurement frequency and maximum transport time</li>
+                <li>Control at the delivery point: arrival time, temperature on arrival, condition of the cooler and recipient's signature</li>
+                <li>Per-shipment traceability, event log and graphic thermal history for audits</li>
+                <li>Impacts linked to a location and a probable cause, so mishandling can be traced to a point on the route</li>
+                <li>Daily conformity status with a technical conclusion and a probable cause for deviations</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= G. TECHNOLOGY ======================= -->
+    <section class="p-section" id="technology" aria-labelledby="h-technology">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Technologies and components</span>
+          <h2 id="h-technology">What the presentation documents</h2>
+        </div>
+        <div class="cols-3">
+          <div class="box">
+            <h3>Hardware</h3>
+            <ul>
+              <li>Smart Cooler (passive thermal container)</li>
+              <li>Embedded monitoring module: temperature, humidity, impact, location</li>
+              <li>Internal continuous data logger</li>
+              <li>−20 °C refrigerant packs, multilayer polypropylene insulation, carbon fiber structure</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Software</h3>
+            <ul>
+              <li>PUZZLE-TRACK web platform: Monitoring, Impacts, Analytics, Last Mile</li>
+              <li>PUZZLEHGO mobile app for last-mile delivery evidence</li>
+              <li>Database with 2-year retention</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Integration and outputs</h3>
+            <ul>
+              <li>API integration with external systems</li>
+              <li>GPS and map-based route visualization (Leaflet with OpenStreetMap, per the map credits)</li>
+              <li>Reports in CSV and PDF</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= H. CONTRIBUTION ======================= -->
+    <section class="p-section alt" id="contribution" aria-labelledby="h-contribution">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Technical contribution</span>
+          <h2 id="h-contribution">What this project shows about my work</h2>
+        </div>
+        <div class="prose">
+          <p><strong>Context:</strong> the solution belongs to PuzzleHumans, the company I founded and lead as CTO, and the presentation was prepared by me.</p>
+          <ul class="bullets">
+            <li><strong>IoT integration end to end:</strong> a physical container, embedded sensing and a web platform designed as one system.</li>
+            <li><strong>Data processing:</strong> raw readings consolidated into trips, stops, thermal points, excursions and impact events.</li>
+            <li><strong>Geospatial information:</strong> routes, stops and impacts tied to locations, so problems can be traced to a point on the route.</li>
+            <li><strong>Operational analytics:</strong> daily indicators, conformity status and probable cause that support accept-or-reject decisions.</li>
+            <li><strong>Data quality and governance:</strong> auditable reports, defined retention and per-shipment traceability for regulated clinical logistics.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= I. RESULTS ======================= -->
+    <section class="p-section" id="results" aria-labelledby="h-results">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Results and demonstrated capabilities</span>
+          <h2 id="h-results">What the documented screens show</h2>
+          <p>The screenshots show the platform working with real transport data in April 2026. The figures below are what the platform reported for one device on the documented days. They show what the system detects; they are not business results.</p>
+        </div>
+
+        <h3 class="sub-h" style="margin-top:0">Daily cold chain report · April 10, 2026</h3>
+        <dl class="metrics">
+          <div class="metric"><dt>Target range</dt><dd>2–8 °C</dd></div>
+          <div class="metric"><dt>Global result</dt><dd>Non-compliant</dd></div>
+          <div class="metric"><dt>Temperature min / max</dt><dd>12.1 / 22.3 °C</dd></div>
+          <div class="metric"><dt>Average temperature</dt><dd>15.74 °C</dd></div>
+          <div class="metric"><dt>Time out of range</dt><dd>11 h 58 min</dd></div>
+          <div class="metric"><dt>Trips detected</dt><dd>17</dd></div>
+          <div class="metric"><dt>Total distance</dt><dd>265.03 km</dd></div>
+        </dl>
+
+        <h3 class="sub-h">Analytics and impacts · April 5, 2026</h3>
+        <dl class="metrics">
+          <div class="metric"><dt>Time in excursion</dt><dd>14 h 16 min</dd></div>
+          <div class="metric"><dt>Temperature min / max</dt><dd>19.20 / 38.60 °C</dd></div>
+          <div class="metric"><dt>Status</dt><dd>Non-conforming</dd></div>
+          <div class="metric"><dt>High and critical impacts listed</dt><dd>8</dd></div>
+          <div class="metric"><dt>Impact magnitude range</dt><dd>11.70–56.34 G</dd></div>
+        </dl>
+        <p class="note">On both days the platform flagged the deviation, generated a probable cause (thermal exposure above the target range; possible drops or rough handling for impacts) and recommended a technical review. The presentation does not state whether the solution is in production or what the client did with these findings.</p>
+      </div>
+    </section>
+
+    <!-- ======================= J. GALLERY ======================= -->
+    <section class="p-section alt" id="gallery" aria-labelledby="h-gallery">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Visual documentation</span>
+          <h2 id="h-gallery">Platform screens and device</h2>
+          <p>Images from the project presentation. Select an image to open it at full size. Client names in the thermal table are blurred for privacy.</p>
+        </div>
+        <ul class="gallery">
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/synlab/route-map-stops.webp" target="_blank" rel="noopener"><img src="../assets/projects/synlab/route-map-stops.webp" width="800" height="448" loading="lazy" decoding="async" alt="Operational map with the courier's route between Quito and Cayambe and a stop detail popup"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Operational map: the day's routes by trip and detected stops, with time, start, end and distance.<span class="src">Presentation, page 19</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/synlab/thermal-points-table.webp" target="_blank" rel="noopener"><img src="../assets/projects/synlab/thermal-points-table.webp" width="720" height="477" loading="lazy" decoding="async" alt="Table of thermal points per trip with times, last temperature, humidity, distance and maximum speed; client names blurred"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Thermal points table: temperature and humidity at each delivery, consolidated per trip. Client names blurred.<span class="src">Presentation, page 20</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/synlab/daily-cold-chain-report.webp" target="_blank" rel="noopener"><img src="../assets/projects/synlab/daily-cold-chain-report.webp" width="720" height="592" loading="lazy" decoding="async" alt="Daily cold chain report with consolidated thermal evaluation, technical conclusion and temperature chart"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Daily cold chain report: thermal evaluation against 2–8 °C, compliance result, technical conclusion and temperature chart.<span class="src">Presentation, page 21</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/synlab/analytics-daily-summary.webp" target="_blank" rel="noopener"><img src="../assets/projects/synlab/analytics-daily-summary.webp" width="800" height="602" loading="lazy" decoding="async" alt="Analytics screen with temperature indicators, executive summary and temperature-versus-time chart"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Analytics: excursions, temperature indicators, conformity status with probable cause, and the day's temperature series.<span class="src">Presentation, page 24</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/synlab/impact-map.webp" target="_blank" rel="noopener"><img src="../assets/projects/synlab/impact-map.webp" width="800" height="345" loading="lazy" decoding="async" alt="Map of Quito with red markers where high and critical impacts were detected"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Impact map: where high and critical impacts occurred along the routes.<span class="src">Presentation, page 22</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/synlab/impact-events-detail.webp" target="_blank" rel="noopener"><img src="../assets/projects/synlab/impact-events-detail.webp" width="800" height="445" loading="lazy" decoding="async" alt="Table of high and critical impacts with magnitude in G, date, time, probable cause and operational note"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Impact detail: severity, magnitude in G, time, probable cause and operational note for each event.<span class="src">Presentation, page 23</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/synlab/smart-cooler-components.webp" target="_blank" rel="noopener"><img src="../assets/projects/synlab/smart-cooler-components.webp" width="960" height="900" loading="lazy" decoding="async" alt="Open Smart Cooler with labeled insulation, monitoring module and internal structure"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Smart Cooler: insulation, embedded monitoring module and internal structure.<span class="src">Presentation, page 7</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/synlab/last-mile-app.webp" target="_blank" rel="noopener"><img class="tall" src="../assets/projects/synlab/last-mile-app.webp" width="850" height="720" loading="lazy" decoding="async" alt="Two phone screens: the PUZZLEHGO login and the Last Mile delivery evidence steps"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Last Mile app: login and the delivery evidence flow (scan QR, take photo, capture location, comment).<span class="src">Presentation, page 25</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/synlab/platform-modules.webp" target="_blank" rel="noopener"><img class="tall" src="../assets/projects/synlab/platform-modules.webp" width="422" height="658" loading="lazy" decoding="async" alt="Platform menu with the Monitoring, Impacts, Analytics and Last Mile modules"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Platform modules: Monitoring (routes, stops and thermal control), Impacts, Analytics and Last Mile.<span class="src">Presentation, page 17</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/synlab/monitoring-daily-summary.webp" target="_blank" rel="noopener"><img src="../assets/projects/synlab/monitoring-daily-summary.webp" width="800" height="159" loading="lazy" decoding="async" alt="Monitoring header with date and device selectors and indicators for distance, maximum speed, stability and average temperature"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Monitoring: daily summary per device, with total distance, maximum speed, thermal stability and average temperature.<span class="src">Presentation, page 18</span></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <nav class="p-end" aria-label="Project navigation">
+    <div class="container">
+      <a class="btn btn-primary" href="../index.html#projects"><svg aria-hidden="true"><use href="#i-left"/></svg>Back to Portfolio</a>
+      <a class="btn" href="../index.html#contact">Contact me</a>
+    </div>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Rommel Daniel Pazmiño Ibarra</div>
+  </footer>
+</body>
+</html>
