@@ -232,3 +232,4 @@ footer.site-footer { padding: 2rem 0; border-top: 1px solid var(--border); color
   body { background: #fff; color: #000; }
 }
 .gallery .wide .figure { max-width: 802px; margin: 0 auto; }
+.gallery .figure img.tall { width: auto; max-height: 440px; margin: 0 auto; }
