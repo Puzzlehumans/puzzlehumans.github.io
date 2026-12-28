@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Refrigerated Truck Route &amp; Cold Chain Analysis · Rommel Pazmiño</title>
+  <meta name="description" content="Technical analysis of a refrigerated truck test route: route reconstruction from GPS data, cargo temperature, humidity, door openings, dew point and impacts.">
+  <meta name="author" content="Rommel Daniel Pazmiño Ibarra">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0a1628">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Refrigerated Truck Route &amp; Cold Chain Analysis · Rommel Pazmiño">
+  <meta property="og:description" content="Route reconstruction and cold chain analysis of a refrigerated truck from telemetry data.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1628'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%232dd4bf'%3ERP%3C/text%3E%3C/svg%3E">
+  <!-- Shared project-page template styles -->
+  <link rel="stylesheet" href="../assets/css/project.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Site">
+      <a class="brand" href="../index.html" aria-label="Rommel Pazmiño, portfolio home">
+        <span class="brand-mark" aria-hidden="true">RP</span>
+        <span class="name">Rommel Pazmiño</span>
+      </a>
+      <a class="back-link" href="../index.html#projects"><svg aria-hidden="true"><use href="#i-left"/></svg>Back to Portfolio</a>
+    </nav>
+  </header>
+
+  <nav class="subnav" aria-label="On this page">
+    <div class="container">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#route">Route</a></li>
+        <li><a href="#temperature">Temperature</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#contribution">Contribution</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ======================= PROJECT HERO ======================= -->
+    <section class="p-hero" aria-labelledby="project-title">
+      <div class="container">
+        <p class="crumbs"><a href="../index.html">Portfolio</a> / <a href="../index.html#projects">Projects</a> / Refrigerated Truck Route</p>
+        <div class="p-hero-grid">
+          <div>
+            <span class="label">Telemetry · Cold chain · Route analysis</span>
+            <h1 id="project-title">Refrigerated Truck Route &amp; Cold Chain Analysis</h1>
+            <p class="client">Test route of a refrigerated truck · PuzzleHumans technical report</p>
+            <p class="lead">A technical analysis of a three-day refrigerated truck test route in Ecuador: the route rebuilt from GPS data, and the cargo's temperature, humidity, door openings and impacts analyzed along the way.</p>
+            <ul class="chips" aria-label="Topics">
+              <li class="chip">GPS route reconstruction</li><li class="chip">Temperature &amp; humidity</li><li class="chip">Event detection</li>
+              <li class="chip">Geolocated events</li><li class="chip">Cold chain analysis</li>
+            </ul>
+            <dl class="facts">
+              <div><dt>Period</dt><dd>October 20–22, 2026</dd></div>
+              <div><dt>Route</dt><dd>Guayas coast to the southern highlands and Zamora Chinchipe</dd></div>
+              <div><dt>Data</dt><dd>GPS positions, cargo temperature and humidity, impacts</dd></div>
+              <div><dt>Deliverable</dt><dd>Technical report with route, temperature and event analysis</dd></div>
+            </dl>
+          </div>
+          <figure class="p-hero-cover">
+            <img src="../assets/projects/refrigerated-truck-route/stable-band-gps-gaps.webp" width="1800" height="692"
+                 alt="Cargo temperature chart over three days with the stable cold band in green and gray bands where GPS position was missing">
+            <figcaption>Cargo temperature with the stable band (green) and the periods without GPS position (gray).</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= OVERVIEW ======================= -->
+    <section class="p-section" id="overview" aria-labelledby="h-overview">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Overview</span>
+          <h2 id="h-overview">What happened to the cargo, and where</h2>
+        </div>
+        <div class="prose">
+          <p>A refrigerated truck ran a <strong>test route</strong> from Lomas de Sargentillo (Guayas) south through Naranjal, Camilo Ponce Enríquez, Catamayo and on to Yantzaza (Zamora Chinchipe). The truck carried a device reporting <strong>position, cargo temperature, humidity and impacts</strong>, with readings roughly every 15 minutes.</p>
+          <p>The report turns that raw telemetry into answers an operations team needs: which route the truck actually took, how long the cargo took to cool, when refrigeration was lost, how many times the doors were opened, whether condensation formed and where the strongest impact happened.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= APPROACH ======================= -->
+    <section class="p-section alt" id="approach" aria-labelledby="h-approach">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Technical approach</span>
+          <h2 id="h-approach">From device readings to a technical report</h2>
+        </div>
+        <ol class="steps">
+          <li><strong>Rebuild the route</strong>GPS positions placed on a map, with stops and road segments, and gaps in the data identified.</li>
+          <li><strong>Build the temperature timeline</strong>Cargo temperature over the whole trip, with the periods without GPS position marked.</li>
+          <li><strong>Find the stable band and the loss of cooling</strong>The period where the temperature held steady, and the moment refrigeration stopped being effective, tied to a location.</li>
+          <li><strong>Detect events with explicit rules</strong>Door openings defined as a rise of 1.8 °C or more between two consecutive readings, with their humidity change and estimated location.</li>
+          <li><strong>Estimate the impact on the product</strong>Shelf life lost and dew point risk, estimated from ambient and packaging temperatures.</li>
+          <li><strong>Locate and explain impacts</strong>The largest impact event placed in time and space, with its possible causes.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ======================= ROUTE ======================= -->
+    <section class="p-section" id="route" aria-labelledby="h-route">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Route reconstruction</span>
+          <h2 id="h-route">The trip, rebuilt from GPS data</h2>
+        </div>
+        <div class="cols-2">
+          <figure class="figure">
+            <img src="../assets/projects/refrigerated-truck-route/route-reconstruction.webp" width="1000" height="1175" loading="lazy" decoding="async"
+                 alt="Map of southwestern Ecuador with the truck's reconstructed route as dashed lines and reporting points from Guayas to Yantzaza">
+            <figcaption>Reconstructed route with the truck's reporting points, from the Guayas coast to Yantzaza.</figcaption>
+          </figure>
+          <div class="box">
+            <h3>Findings</h3>
+            <ul>
+              <li>About 760 km in a straight line between points, estimated at roughly 1,250 km by road</li>
+              <li>A 17-hour data gap: no reports between Oct 20, 18:25 and Oct 21, 11:52, while the truck moved about 130 km; probably a night without signal or stopped</li>
+              <li>Estimated average road speed between 45 and 62 km/h</li>
+              <li>The truck arrived on Oct 22 at 00:40 and stayed stopped in every report until the end of the data</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= TEMPERATURE ======================= -->
+    <section class="p-section alt" id="temperature" aria-labelledby="h-temperature">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Temperature analysis</span>
+          <h2 id="h-temperature">How the cargo cooled, held and warmed</h2>
+        </div>
+        <figure class="figure" style="margin-bottom:2rem">
+          <img src="../assets/projects/refrigerated-truck-route/cargo-temperature-timeline.webp" width="1472" height="680" loading="lazy" decoding="async"
+               alt="Line chart of cargo temperature from Oct 20, 10:00 to Oct 22, 23:00">
+          <figcaption>Cargo temperature, Oct 20, 10:00 to Oct 22, 23:00.</figcaption>
+        </figure>
+
+        <h3 class="sub-h" style="margin-top:0">Timeline</h3>
+        <ul class="caps">
+          <li class="cap"><div class="cap-top"><strong>Oct 20, 10:00 · ~30 °C</strong></div><p>Departure with a warm cargo box.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Oct 20, 13:50 · 7.2 °C</strong></div><p>First reading below 7.5 °C, 3 h 50 min after departure.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Oct 20, 19:20 · 2.9 °C</strong></div><p>Coldest point of the trip.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Oct 20, 20:06 → Oct 21, 07:33 · 6–9 °C</strong></div><p>Stable band of about 11.5 hours.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Oct 21, 07:48 · 12 °C</strong></div><p>The cargo starts losing cold.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Oct 21, 12:07 · 20 °C</strong></div><p>No effective refrigeration from here, with the truck in Yantzaza. After this, 21–30 °C until the end of the data.</p></li>
+        </ul>
+        <p class="note">The report places the start of the stable band between Balsas and Portovelo (El Oro) and its end in Yantzaza, where the cargo was delivered. The truck took 10 h 06 min to stabilize near 7.5 °C.</p>
+      </div>
+    </section>
+
+    <!-- ======================= EVENTS ======================= -->
+    <section class="p-section" id="events" aria-labelledby="h-events">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Events and product impact</span>
+          <h2 id="h-events">Door openings, condensation and impacts</h2>
+        </div>
+
+        <h3 class="sub-h" style="margin-top:0">Significant door openings (rise of 1.8 °C or more between consecutive readings)</h3>
+        <div class="box" style="overflow-x:auto">
+          <table class="data-table">
+            <caption class="visually-hidden">Significant door openings detected</caption>
+            <thead><tr><th scope="col">#</th><th scope="col">Start → end</th><th scope="col">Temperature / humidity</th><th scope="col">Type</th><th scope="col">Estimated location</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Oct 20, 11:07 → 11:37</td><td>11.0 → 13.2 °C; 45 → 86 %</td><td>Long opening</td><td>Lomas de Sargentillo, Guayas</td></tr>
+              <tr><td>2</td><td>Oct 21, 07:33 → 08:03</td><td>8.0 → 12.2 °C; 92 → 96 %</td><td>Short opening</td><td>Yantzaza</td></tr>
+              <tr><td>3</td><td>Oct 21, 08:03 → 10:03</td><td>10.5–12 °C for 2 h; 96 %</td><td>Long opening</td><td>Yantzaza</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cols-3" style="margin-top:1.5rem">
+          <div class="box">
+            <h3>Dew point</h3>
+            <ul>
+              <li>Oct 20, 18:00–19:35: the unit over-cooled; air dropped to about 3 °C while the product, slower, reached about 5.7 °C</li>
+              <li>Enough to wet cartons and labels, not the sealed product: a thin film of moisture, not dripping</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Product shelf life</h3>
+            <ul>
+              <li>Assuming the cargo was unloaded in Yantzaza and a packaging temperature of 4 °C, about 1 hour of product life was lost to refrigeration variations</li>
+              <li>The product arrived with practically its expected shelf life</li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3>Impacts</h3>
+            <ul>
+              <li>Largest event: Oct 21 at 20:37, in Naranjal</li>
+              <li>Possible causes: a strong pothole or speed bump, hard braking, or the sensor coming loose and tipping over</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= CAPABILITIES ======================= -->
+    <section class="p-section alt" id="capabilities" aria-labelledby="h-capabilities">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Capabilities</span>
+          <h2 id="h-capabilities">What the analysis delivers</h2>
+          <p>Each item is labeled by how the report supports it.</p>
+        </div>
+        <p class="legend">
+          <span><span class="ev ev-demonstrated">Measured</span> taken from the device data</span>
+          <span><span class="ev ev-conceptual">Estimated</span> an estimate or interpretation in the report</span>
+        </p>
+        <ul class="caps">
+          <li class="cap"><div class="cap-top"><strong>Route reconstruction</strong><span class="ev ev-demonstrated">Measured</span></div><p>GPS reporting points placed on a map, with stops, arrival and data gaps.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Cargo temperature timeline</strong><span class="ev ev-demonstrated">Measured</span></div><p>Full temperature series with the stable band and the periods without GPS.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Loss of refrigeration, located</strong><span class="ev ev-demonstrated">Measured</span></div><p>Time and place where cooling stopped being effective (Yantzaza, Oct 21, 12:07).</p></li>
+          <li class="cap"><div class="cap-top"><strong>Door opening detection</strong><span class="ev ev-demonstrated">Measured</span></div><p>Rule-based detection from temperature jumps, with humidity change and estimated location.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Road distance and speed</strong><span class="ev ev-conceptual">Estimated</span></div><p>Road distance of about 1,250 km and an average speed of 45–62 km/h, estimated from segments.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Shelf life and dew point</strong><span class="ev ev-conceptual">Estimated</span></div><p>Product life lost and condensation risk, estimated from ambient and packaging temperatures.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Impact interpretation</strong><span class="ev ev-conceptual">Estimated</span></div><p>Largest impact located in time and place, with its possible causes.</p></li>
+          <li class="cap"><div class="cap-top"><strong>Data gap handling</strong><span class="ev ev-conceptual">Estimated</span></div><p>A 17-hour reporting gap identified, with the distance covered and its probable cause.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================= CONTRIBUTION ======================= -->
+    <section class="p-section" id="contribution" aria-labelledby="h-contribution">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Technical contribution</span>
+          <h2 id="h-contribution">What this project shows about my work</h2>
+        </div>
+        <div class="prose">
+          <p><strong>Context:</strong> a technical report produced by PuzzleHumans, the company I founded and lead as CTO.</p>
+          <ul class="bullets">
+            <li><strong>Telemetry to insight:</strong> raw readings from a moving truck turned into a clear account of what happened to the cargo.</li>
+            <li><strong>Geospatial analysis:</strong> temperature changes, door openings and impacts tied to places on the route.</li>
+            <li><strong>Data quality awareness:</strong> reporting gaps found, measured and explained instead of hidden.</li>
+            <li><strong>Explicit event rules:</strong> door openings detected with a stated threshold, so results can be checked and repeated.</li>
+            <li><strong>Operational interpretation:</strong> cooling time, loss of refrigeration, condensation and shelf life translated into decisions for the logistics team.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= RESULTS ======================= -->
+    <section class="p-section alt" id="results" aria-labelledby="h-results">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Results</span>
+          <h2 id="h-results">Key figures from the report</h2>
+          <p>Figures reported for this test route. They describe the trip; they are not business results.</p>
+        </div>
+        <dl class="metrics">
+          <div class="metric"><dt>Time to reach ~7.5 °C</dt><dd>3 h 50 min</dd></div>
+          <div class="metric"><dt>Stable band</dt><dd>~11.5 h</dd></div>
+          <div class="metric"><dt>Stable band mean / min / max</dt><dd>7.8 / 6.2 / 8.9 °C</dd></div>
+          <div class="metric"><dt>Coldest reading</dt><dd>2.9 °C</dd></div>
+          <div class="metric"><dt>Significant door openings</dt><dd>3</dd></div>
+          <div class="metric"><dt>Longest data gap</dt><dd>17 h</dd></div>
+          <div class="metric"><dt>Estimated product life lost</dt><dd>~1 h</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ======================= GALLERY ======================= -->
+    <section class="p-section" id="gallery" aria-labelledby="h-gallery">
+      <div class="container">
+        <div class="p-head">
+          <span class="eyebrow">Visual documentation</span>
+          <h2 id="h-gallery">Figures from the report</h2>
+          <p>Select an image to open it at full size.</p>
+        </div>
+        <ul class="gallery">
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/refrigerated-truck-route/route-reconstruction.webp" target="_blank" rel="noopener"><img class="tall" src="../assets/projects/refrigerated-truck-route/route-reconstruction.webp" width="1000" height="1175" loading="lazy" decoding="async" alt="Map with the truck's reconstructed route and reporting points"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Route reconstruction: reporting points and road segments from the Guayas coast to Yantzaza.<span class="src">Report, figure 1</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="figure">
+              <a href="../assets/projects/refrigerated-truck-route/cargo-temperature-timeline.webp" target="_blank" rel="noopener"><img src="../assets/projects/refrigerated-truck-route/cargo-temperature-timeline.webp" width="1472" height="680" loading="lazy" decoding="async" alt="Cargo temperature line chart over three days"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Cargo temperature: cooling from about 30 °C, stable band, and the rise after refrigeration was lost.<span class="src">Report, figure 2</span></figcaption>
+            </figure>
+          </li>
+          <li class="wide">
+            <figure class="figure" style="max-width:none">
+              <a href="../assets/projects/refrigerated-truck-route/stable-band-gps-gaps.webp" target="_blank" rel="noopener"><img src="../assets/projects/refrigerated-truck-route/stable-band-gps-gaps.webp" width="1800" height="692" loading="lazy" decoding="async" alt="Cargo temperature chart with the stable band in green and periods without GPS in gray"><span class="visually-hidden"> (opens full size in a new tab)</span></a>
+              <figcaption>Stable band (green, Oct 20 20:06 → Oct 21 07:34, mean 7.8 °C) and periods without GPS position (gray).<span class="src">Report, figure 3</span></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <nav class="p-end" aria-label="Project navigation">
+    <div class="container">
+      <a class="btn btn-primary" href="../index.html#projects"><svg aria-hidden="true"><use href="#i-left"/></svg>Back to Portfolio</a>
+      <a class="btn" href="../index.html#contact">Contact me</a>
+    </div>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Rommel Daniel Pazmiño Ibarra</div>
+  </footer>
+</body>
+</html>
